@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "date": "2026-11-17",
+  "generated_at": "2026-11-17T23:50:03.442306+00:00",
+  "next_refresh_at": null,
+  "editorial_mode": "reviewed_initial_edition",
+  "refresh_status": "paused",
+  "categories": [
+    {
+      "name": "AI",
+      "stories": [
+        {
+          "id": "8f6af8c44a4a1bfb5de3",
+          "text": "OpenAI introduces GPT-6.2 Astra and Sol for ChatGPT Work, Codex, and the API.",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+          "source": "OpenAI",
+          "published_at": "2026-11-17T17:45:00+00:00"
+        },
+        {
+          "id": "af36944b8f532014f977",
+          "text": "Google expands access to Gemini Tasks for calls, website interactions, and purchases.",
+          "url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases",
+          "source": "TechCrunch",
+          "published_at": "2026-11-17T19:02:20+00:00"
+        },
+        {
+          "id": "92ead912d06bbf7e268a",
+          "text": "Google plans to retain Gemini chats for two months, even with conversation history turned off.",
+          "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off",
+          "source": "TechCrunch",
+          "published_at": "2026-11-17T18:48:23+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Chips",
+      "stories": [
+        {
+          "id": "7082e39b2939fcd7ec25",
+          "text": "Nvidia’s board says it does not intend to reinstate Jensen Huang as CEO.",
+          "url": "https://www.theverge.com/report/1035465/nvidia-says-it-will-not-reinstate-jensen-huang-as-ceo",
+          "source": "The Verge",
+          "published_at": "2026-11-17T22:05:05+00:00"
+        },
+        {
+          "id": "7648720b0216823afd6f",
+          "text": "Nvidia’s interim CEO says the company will stop selling chips to China.",
+          "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster",
+          "source": "TechCrunch",
+          "published_at": "2026-11-17T23:37:48+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Markets",
+      "stories": [
+        {
+          "id": "b799c7a547e46a1f8163",
+          "text": "US stock-index futures rise after Nvidia’s sales forecast beats Wall Street estimates.",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-17/stock-market-today-dow-s-p-live-updates",
+          "source": "Bloomberg Markets",
+          "published_at": "2026-11-17T22:07:08+00:00"
+        },
+        {
+          "id": "dc52e334dcb4a8525419",
+          "text": "Amazon and Google will together own nearly 30% of Anthropic after its IPO, TechCrunch reports.",
+          "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo",
+          "source": "TechCrunch",
+          "published_at": "2026-11-17T22:29:05+00:00"
+        },
+        {
+          "id": "e9270132a5cc95621a59",
+          "text": "Gold holds near a 14-month low as Fed officials press the case for further rate hikes.",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-17/gold-steadies-near-14-month-low-as-rate-hike-pressure-mounts",
+          "source": "Bloomberg Markets",
+          "published_at": "2026-11-17T23:33:52+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Autonomy",
+      "stories": [
+        {
+          "id": "c4b3aa94d008d82620ab",
+          "text": "Waymo suspends freeway rides nationwide following a California DMV order over safety concerns.",
+          "url": "https://techcrunch.com/2026/11/17/waymo-suspends-freeway-rides-nationwide-after-california-dmv-order",
+          "source": "TechCrunch",
+          "published_at": "2026-11-17T19:49:41+00:00"
+        },
+        {
+          "id": "968d8a0c9de0bbf4f509",
+          "text": "Uber and Zipline launch drone delivery in Texas, with expansion to more cities planned.",
+          "url": "https://techcrunch.com/2026/11/17/uber-and-ziplines-drone-delivery-service-takes-off-in-texas-with-dozens-of-cities-to-follow",
+          "source": "TechCrunch",
+          "published_at": "2026-11-17T15:07:06+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Infrastructure",
+      "stories": [
+        {
+          "id": "1a64c73f5f933af839d7",
+          "text": "Apple reports outages affecting services including iCloud, the App Store, and Apple Music.",
+          "url": "https://techcrunch.com/2026/11/17/apple-services-including-icloud-app-store-and-apple-music-hit-by-outage",
+          "source": "TechCrunch",
+          "published_at": "2026-11-17T18:55:40+00:00"
+        },
+        {
+          "id": "011b27afc6a841bff218",
+          "text": "NVIDIA announces new tools for scientific AI agents at the SC26 supercomputing conference.",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-sc26",
+          "source": "NVIDIA",
+          "published_at": "2026-11-17T14:00:10+00:00"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "bloomberg-markets",
+      "name": "Bloomberg Markets",
+      "status": "ok",
+      "count": 20,
+      "checked_at": "2026-11-17T23:48:37.322098+00:00"
+    },
+    {
+      "id": "bbc-business",
+      "name": "BBC Business",
+      "status": "ok",
+      "count": 16,
+      "checked_at": "2026-11-17T23:48:37.322098+00:00"
+    },
+    {
+      "id": "bbc-tech",
+      "name": "BBC Technology",
+      "status": "ok",
+      "count": 10,
+      "checked_at": "2026-11-17T23:48:37.322098+00:00"
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "status": "ok",
+      "count": 10,
+      "checked_at": "2026-11-17T23:48:37.322098+00:00"
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "status": "ok",
+      "count": 20,
+      "checked_at": "2026-11-17T23:48:37.322098+00:00"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "status": "ok",
+      "count": 5,
+      "checked_at": "2026-11-17T23:48:37.322098+00:00"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "status": "ok",
+      "count": 3,
+      "checked_at": "2026-11-17T23:48:37.322098+00:00"
+    },
+    {
+      "id": "fed",
+      "name": "Federal Reserve",
+      "status": "ok",
+      "count": 0,
+      "checked_at": "2026-11-17T23:48:37.322098+00:00"
+    },
+    {
+      "id": "x",
+      "name": "X Search",
+      "status": "not_configured",
+      "count": 0
+    }
+  ]
+}
