@@ -18,9 +18,9 @@ window.gazetteAI={
   if(!key)throw Error(`Add your ${config.name} API key first.`);
   let response,body;
   if(id==='openai'||id==='xai'){
-   response=await fetch(id==='openai'?'https://api.openai.com/v1/responses':'https://api.x.ai/v1/responses',{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${key}`},body:JSON.stringify({model:config.model,store:false,max_output_tokens:maxTokens,...(schema&&id==='openai'?{text:{format:{type:'json_schema',name:'gazette_deep_dive',strict:true,schema}}}:{}),tools:[{type:'web_search'}],input:[{role:'system',content:system},{role:'user',content:prompt}]})});
+   response=await fetch(id==='openai'?'https://api.openai.com/v1/responses':'https://api.x.ai/v1/responses',{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${key}`},body:JSON.stringify({model:config.model,store:false,max_output_tokens:schema&&id==='openai'?24000:maxTokens,...(schema&&id==='openai'?{reasoning:{effort:'low'},text:{format:{type:'json_schema',name:'gazette_deep_dive',strict:true,schema}}}:{}),tools:[{type:'web_search'}],input:[{role:'system',content:system},{role:'user',content:prompt}]})});
    body=await response.json();if(!response.ok)throw Error(body.error?.message||`${config.name} rejected this request.`);
-   if(body.status==='incomplete')throw Error('The AI stopped before completing the report. Your key is saved; please retry the analysis.');
+   if(body.status==='incomplete'){const reason=body.incomplete_details?.reason;throw Error(reason==='max_output_tokens'?'The analysis reached its response limit before finishing. No complete report was saved.':reason==='content_filter'?'The provider could not complete this report because of its content filter.':'The provider returned an unfinished report'+(reason?' ('+reason+')':'')+'. No complete report was saved.');}
    if(body.status==='failed'||body.error)throw Error(body.error?.message||'The provider could not complete this analysis. Please retry.');
    if((body.output||[]).some(x=>(x.content||[]).some(c=>c.type==='refusal')))throw Error('The provider declined this analysis. No completed report was saved.');
    return body.output_text||(body.output||[]).flatMap(x=>x.content||[]).filter(x=>x.type==='output_text').map(x=>x.text).join('\n');
