@@ -13,13 +13,16 @@ window.gazetteAI={
  configured(provider){const s=readAISettings();return !!s.keys[provider||s.provider]},
  provider(){return readAISettings().provider},
  name(provider){return AI_PROVIDERS[provider||readAISettings().provider]?.name||'AI'},
- async ask({system,prompt,provider,maxTokens=1800}){
+ async ask({system,prompt,provider,maxTokens=1800,schema}){
   const settings=readAISettings(),id=provider||settings.provider,key=settings.keys[id],config=AI_PROVIDERS[id];
   if(!key)throw Error(`Add your ${config.name} API key first.`);
   let response,body;
   if(id==='openai'||id==='xai'){
-   response=await fetch(id==='openai'?'https://api.openai.com/v1/responses':'https://api.x.ai/v1/responses',{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${key}`},body:JSON.stringify({model:config.model,store:false,max_output_tokens:maxTokens,tools:[{type:'web_search'}],input:[{role:'system',content:system},{role:'user',content:prompt}]})});
+   response=await fetch(id==='openai'?'https://api.openai.com/v1/responses':'https://api.x.ai/v1/responses',{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${key}`},body:JSON.stringify({model:config.model,store:false,max_output_tokens:maxTokens,...(schema&&id==='openai'?{text:{format:{type:'json_schema',name:'gazette_deep_dive',strict:true,schema}}}:{}),tools:[{type:'web_search'}],input:[{role:'system',content:system},{role:'user',content:prompt}]})});
    body=await response.json();if(!response.ok)throw Error(body.error?.message||`${config.name} rejected this request.`);
+   if(body.status==='incomplete')throw Error('The AI stopped before completing the report. Your key is saved; please retry the analysis.');
+   if(body.status==='failed'||body.error)throw Error(body.error?.message||'The provider could not complete this analysis. Please retry.');
+   if((body.output||[]).some(x=>(x.content||[]).some(c=>c.type==='refusal')))throw Error('The provider declined this analysis. No completed report was saved.');
    return body.output_text||(body.output||[]).flatMap(x=>x.content||[]).filter(x=>x.type==='output_text').map(x=>x.text).join('\n');
   }
   if(id==='anthropic'){
@@ -39,4 +42,4 @@ window.openAIKeySettings=(provider)=>{drawAIKey(provider||gazetteAI.provider());
 document.querySelector('#ai-provider').onchange=e=>drawAIKey(e.target.value);
 document.querySelector('#ai-key-close').onclick=()=>aiDialog.close();
 document.querySelector('#ai-key-remove').onclick=()=>{const provider=document.querySelector('#ai-provider').value,s=readAISettings();delete s.keys[provider];writeAISettings(s);drawAIKey(provider);window.render?.();window.notice?.(`${AI_PROVIDERS[provider].name} key removed from this browser`)};
-document.querySelector('#ai-key-form').onsubmit=e=>{e.preventDefault();const provider=document.querySelector('#ai-provider').value,key=document.querySelector('#ai-api-key').value.trim();if(key.length<8){document.querySelector('#ai-key-result').textContent='That key looks incomplete.';return}const s=readAISettings();s.provider=provider;s.keys[provider]=key;try{writeAISettings(s)}catch(error){document.querySelector('#ai-key-result').textContent='This browser could not save the key.';return}aiDialog.close();window.render?.();window.notice?.(`${AI_PROVIDERS[provider].name} connected for private page analysis`)};
+document.querySelector('#ai-key-form').onsubmit=e=>{e.preventDefault();const provider=document.querySelector('#ai-provider').value,key=document.querySelector('#ai-api-key').value.trim();if(key.length<8){document.querySelector('#ai-key-result').textContent='That key looks incomplete.';return}const s=readAISettings();s.provider=provider;s.keys[provider]=key;try{writeAISettings(s)}catch(error){document.querySelector('#ai-key-result').textContent='This browser could not save the key.';return}aiDialog.close();window.render?.();window.notice?.(`${AI_PROVIDERS[provider].name} key saved for private page analysis`)};

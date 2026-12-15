@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const app=fs.readFileSync('app.js','utf8');
+const parsing=app.slice(app.indexOf('function deepDiveSchema'),app.indexOf('async function startPublicDeepDive'));
+const ctx={};vm.createContext(ctx);vm.runInContext(parsing,ctx);
+assert.throws(()=>ctx.parseDeepDive('{"summary":"test","takeaways":[{"title":"bad"} broken]}'),/malformed or unfinished/);
+assert.equal(ctx.parseDeepDive(JSON.stringify({summary:'Valid',takeaways:[{title:'Idea'}],companies:[]})).summary,'Valid');
+assert.equal(ctx.deepDiveSchema().additionalProperties,false);
+const byok=fs.readFileSync('byok.js','utf8').split('const aiDialog=')[0];
+let payload,response={status:'completed',output_text:'{"summary":"ok"}'};
+const client={window:{},localStorage:{getItem:()=>JSON.stringify({provider:'openai',keys:{openai:'test-only'}})},fetch:async(u,o)=>{payload=JSON.parse(o.body);return {ok:true,json:async()=>response}}};vm.createContext(client);vm.runInContext(byok,client);
+(async()=>{assert.equal(await client.window.gazetteAI.ask({system:'test',prompt:'test',schema:ctx.deepDiveSchema()}),'{"summary":"ok"}');assert.equal(payload.text.format.strict,true);assert.equal(payload.store,false);response={status:'incomplete',output_text:'{"summary":'};await assert.rejects(()=>client.window.gazetteAI.ask({system:'test',prompt:'test'}),/stopped before completing/);response={status:'completed',output:[{content:[{type:'refusal',refusal:'No'}]}]};await assert.rejects(()=>client.window.gazetteAI.ask({system:'test',prompt:'test'}),/declined/);console.log('Deep Dive regression checks passed; no paid API calls.');})().catch(e=>{console.error(e);process.exit(1)});
