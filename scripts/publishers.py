@@ -41,7 +41,7 @@ def date(value):
 DATE_RE=r'\b(?:\d{4}-\d{2}-\d{2}|(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{1,2},\s+\d{4}|\d{1,2}\s+[A-Z]{3},\s+\d{4})\b'
 def recent(s,d):return d and datetime.now(timezone.utc)-timedelta(days=s.get('days',60))<=d<=datetime.now(timezone.utc)+timedelta(days=1)
 def item(app,s,url,title,d,description='',kind=None):
- i=catalog.product_item(app,s,url,title,d,description);i['format']=kind or s.get('format','Product update');return i
+ i=(catalog.authority_item(app,s,url,title,d,description) if s.get('module')=='authorities' else catalog.product_item(app,s,url,title,d,description));i['format']=kind or s.get('format','Product update');return i
 
 def streams(raw):
  yield raw
@@ -63,15 +63,21 @@ def objects(raw):
 def linked_articles(app,s,raw):
  """Discover all embedded listing links, then read each article's publication date."""
  urls={}
+ for v in objects(raw):
+  path=v.get('pathname','')
+  if isinstance(path,str) and re.search(s['path_pattern'],path):urls.setdefault(urljoin(s['page'],path),None)
  for stream in streams(raw):
   for path in re.findall(r'(?:href=|"href"\s*:)"([^"]+)"',stream):
    if re.search(s['path_pattern'],path):urls.setdefault(urljoin(s['page'],html.unescape(path)),None)
  # Restrict to publisher origin, not arbitrary links in publisher content.
- urls=list(dict.fromkeys(u.rstrip('/') for u in urls if urlparse(u).netloc==urlparse(s['page']).netloc))
+ urls=list(dict.fromkeys(u.rstrip('/') for u in urls if urlparse(u).netloc==urlparse(s['page']).netloc and urlparse(u).path not in s.get('removed_paths',[])))
  if not urls:raise ValueError('No article links found: publisher layout changed')
 
  def read(url):
-  page=catalog.fetch(url);tree=Tree(page).root;h=tree.find('h1')
+  try:page=catalog.fetch(url)
+  except FileNotFoundError:
+   print('Publisher article removed (404): '+url);return None
+  tree=Tree(page).root;h=tree.find('h1')
   title=h.text() if h else ''
   if not title:return None
   if s.get('exclude') and re.search(s['exclude'],title,re.I):return None

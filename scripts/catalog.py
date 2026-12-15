@@ -9,6 +9,10 @@ from html.parser import HTMLParser
 from urllib.parse import urlparse,urljoin
 
 SOURCES=[
+ {'id':'ara-kharazian','removed_paths':['/blog/trends-in-data-enrichment-vendors-q1-2025','/data/advertising-index'],'name':'Ara Kharazian · Ramp','module':'authorities','page':'https://ramp.com/authors/ara-kharazian','parser':'linked-articles','path_pattern':r'^/(?:data|blog)/(?!ai-index$|ai-jobs-impact$)[^/?#]+$','days':3650,'logo':'/ramp-logo.png','format':'Article'},
+ {'id':'ramp-economics','name':'Ramp Economics Lab · Research','module':'authorities','page':'https://ramp.com/data','parser':'linked-articles','path_pattern':r'^/data/(?!ai-index$|ai-jobs-impact$)[^/?#]+$','days':3650,'logo':'/ramp-logo.png','format':'Research'},
+ {'id':'ramp-econlab-newsletter','name':'Ramp Economics Lab · Newsletter','module':'authorities','feed':'https://econlab.substack.com/feed','days':365,'logo':'/ramp-logo.png','format':'Article'},
+
  {'id':'dwarkesh','name':'Dwarkesh Podcast','module':'authorities','feed':'https://www.dwarkesh.com/feed','days':30},
  {'id':'a16z','name':'The a16z Show','module':'authorities','feed':'https://feeds.simplecast.com/JGE3yC0V','days':30},
  {'id':'a16z-articles','name':'a16z Articles','module':'authorities','feed':'https://a16z.com/post-sitemap3.xml','parser':'sitemap','days':30,'logo':'/a16z-logo.jpg'},
@@ -80,7 +84,9 @@ SOURCES=[
 def fetch(url):
  if urlparse(url).scheme!='https':raise ValueError('Source must use HTTPS.')
  p=subprocess.run(['curl','-fLsS','--compressed','--max-time','40','--max-filesize','15000000','--proto','=https','--proto-redir','=https','-A','Mozilla/5.0',url],capture_output=True)
- if p.returncode:raise ValueError('Source unavailable. Try again later.')
+ if p.returncode:
+  if p.returncode==22 and b'404' in p.stderr:raise FileNotFoundError('Publisher removed article: '+url)
+  raise ValueError('Source unavailable. Try again later.')
  # A few publisher feeds occasionally contain one malformed byte. Keep the
  # rest of the valid feed instead of treating the entire source as offline.
  return p.stdout.decode('utf-8',errors='replace')
