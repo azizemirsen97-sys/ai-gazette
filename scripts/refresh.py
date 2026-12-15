@@ -25,6 +25,18 @@ def collect(source):
             batch=catalog.parse_source(text_parser,source,raw)
             if not batch:break
             items.extend(batch)
+    if source.get('pagination'):
+        page=1;visited=set()
+        while True:
+            pattern=r'href=[\"\']([^\"\']*(?:posts-page'+str(page+1)+r'\.html|/blog/page/'+str(page+1)+r'/?))'
+            match=re.search(pattern,raw)
+            if not match:break
+            url=urljoin(source['page'],match[1])
+            if url in visited or page>=50:raise ValueError('Publisher pagination did not finish')
+            visited.add(url);page+=1
+            raw=catalog.fetch(url);batch=catalog.parse_source(text_parser,source,raw)
+            if not batch:break
+            items.extend(batch)
     return list({item['id']:item for item in items}.values())
 
 def canonical_url(url):
@@ -51,7 +63,7 @@ def refresh(snapshot, fetch_source=collect):
                         if existing_id!=item['id'] and canonical_url(existing.get('url'))==canonical_url(item['url']):del items[existing_id]
                     old=items.get(item['id'],{})
                     items[item['id']]={**old,**item,'status':'ready' if old.get('result') else 'idle','saved':0,'error':None,'result':old.get('result'),'transcript_words':0,'provenance':None}
-                statuses[source['id']]={'id':source['id'],'checked':stamp,'error':None,'count':len(captured)}
+                statuses[source['id']]={'id':source['id'],'checked':stamp,'error':None,'count':len(captured),'latest_published':max((i['published'] for i in captured),default=None)}
                 print(source['id'],len(captured),'releases')
             except Exception as error:
                 failures+=1

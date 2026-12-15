@@ -54,6 +54,25 @@ SOURCES=[
  {'id':'ramp-api','name':'Ramp · API','module':'products','feed':'https://docs.ramp.com/rss.xml','days':120,'logo':'/ramp-logo.png','format':'API update'},
  {'id':'ramp-announcements','name':'Ramp · Product announcements','module':'products','page':'https://ramp.com/blog','parser':'ramp-announcements','days':120,'logo':'/ramp-logo.png'},
  {'id':'ramp-inspect','name':'Ramp · Inspect','module':'products','page':'https://ramp.com/blog','parser':'ramp-inspect','days':120,'logo':'/ramp-logo.png'},
+ {'id': 'fireworks', 'name': 'Fireworks · Engineering', 'module': 'products', 'page': 'https://fireworks.ai/blog', 'parser': 'dated-cards', 'days': 60, 'logo': '', 'path_pattern': '^/(?:blog|research)/[^/]+/?$', 'format': 'Engineering update', 'pagination': 'numbered', 'exclude': 'funding|series [a-z]|\\brais(?:e|es|ed|ing)\\b'},
+ {'id': 'fireworks-changelog', 'name': 'Fireworks · Changelog', 'module': 'products', 'page': 'https://docs.fireworks.ai/updates/changelog', 'parser': 'fireworks-updates', 'days': 60, 'logo': ''},
+ {'id': 'baseten', 'name': 'Baseten · Engineering', 'module': 'products', 'page': 'https://www.baseten.co/blog/', 'parser': 'linked-articles', 'days': 60, 'logo': '', 'path_pattern': '^/blog/[^/]+/?$', 'format': 'Engineering update', 'exclude': 'series [a-z]|funding|early screening'},
+ {'id': 'baseten-changelog', 'name': 'Baseten · Changelog', 'module': 'products', 'page': 'https://www.baseten.co/resources/type/changelog/', 'parser': 'linked-articles', 'days': 60, 'logo': '', 'path_pattern': '^/resources/changelog/[^/]+/?$'},
+ {'id': 'nebius', 'name': 'Nebius · Engineering', 'module': 'products', 'page': 'https://nebius.com/blog', 'parser': 'nebius-index', 'days': 60, 'logo': '', 'path_pattern': '^/blog/posts/[^/]+$', 'format': 'Engineering update'},
+ {'id': 'nebius-changelog', 'name': 'Nebius · Release notes', 'module': 'products', 'page': 'https://nebius.com/release-notes', 'parser': 'dated-cards', 'days': 60, 'logo': '', 'path_pattern': '^/release-notes/posts/[^/]+$'},
+ {'id': 'palantir', 'name': 'Palantir · Release notes', 'module': 'products', 'page': 'https://www.palantir.com/docs/foundry/announcements/release-notes', 'parser': 'palantir-releases', 'days': 60, 'logo': ''},
+ {'id': 'palantir-engineering', 'name': 'Palantir · Engineering', 'module': 'products', 'feed': 'https://blog.palantir.com/feed', 'days': 60, 'logo': '', 'format': 'Engineering update', 'exclude_title_keywords': ['earnings', 'financial results']},
+ {'id': 'xai', 'name': 'Grok / xAI · API updates', 'module': 'products', 'page': 'https://docs.x.ai/docs/release-notes', 'parser': 'xai-timeline', 'days': 60, 'logo': ''},
+ {'id': 'anthropic-engineering', 'name': 'Anthropic · Engineering', 'module': 'products', 'page': 'https://www.anthropic.com/engineering', 'parser': 'linked-articles', 'days': 60, 'logo': '', 'path_pattern': '^/(?:engineering|research)/(?!team/)[^/]+$', 'format': 'Engineering update'},
+ {'id': 'cursor-engineering', 'name': 'Cursor · Engineering', 'module': 'products', 'page': 'https://cursor.com/blog', 'parser': 'dated-cards', 'days': 60, 'logo': '', 'path_pattern': '^/(?:blog|research)/[^/]+/?$', 'format': 'Engineering update', 'card_include': '\\b(?:research|product|engineering)\\b'},
+ {'id': 'openai-developers', 'name': 'OpenAI · Developers', 'module': 'products', 'page': 'https://developers.openai.com/blog', 'parser':'linked-articles', 'path_pattern':r'^/blog/[^/]+/?$', 'days': 60, 'logo': '', 'format': 'Developer update'},
+ {'id': 'openai-api', 'name': 'OpenAI · API changelog', 'module': 'products', 'page': 'https://developers.openai.com/api/docs/changelog', 'parser': 'openai-timeline', 'days': 60, 'logo': ''},
+ {'id': 'nvidia-engineering', 'name': 'NVIDIA · Developer', 'module': 'products', 'feed': 'https://developer.nvidia.com/blog/feed/', 'days': 60, 'logo': '', 'format': 'Engineering update'},
+ {'id': 'amd-rocm', 'name': 'AMD · ROCm Engineering', 'module': 'products', 'page': 'https://rocm.blogs.amd.com/posts.html', 'parser':'dated-cards', 'path_pattern':r'^\./.+/[^/]+\.html$', 'pagination':'amd', 'days': 60, 'logo': '', 'format': 'Engineering update'},
+ {'id': 'stripe-engineering', 'name': 'Stripe · Engineering', 'module': 'products', 'feed': 'https://stripe.dev/blog/feed', 'days': 60, 'logo': '', 'format': 'Engineering update'},
+ {'id': 'stripe-changelog', 'name': 'Stripe · API changelog', 'module': 'products', 'page': 'https://docs.stripe.com/changelog', 'parser': 'stripe-changelog', 'days': 60, 'logo': ''},
+ {'id': 'mistral-changelog', 'name': 'Mistral · Changelog', 'module': 'products', 'page': 'https://docs.mistral.ai/getting-started/changelog', 'parser': 'dated-cards', 'days': 60, 'logo': '', 'path_pattern': '^/resources/release-notes/[^/]+$'},
+ {'id': 'gemini-api', 'name': 'Google · Gemini API', 'module': 'products', 'page': 'https://ai.google.dev/gemini-api/docs/changelog', 'parser': 'heading-changelog', 'days': 60, 'logo': ''},
  {'id':'fed-policy','name':'Federal Reserve · Monetary policy','module':'economics','feed':'https://www.federalreserve.gov/feeds/press_monetary.xml','days':30,'logo':''},
  {'id':'fed-speeches','name':'Federal Reserve · Speeches','module':'economics','feed':'https://www.federalreserve.gov/feeds/speeches_and_testimony.xml','days':30,'logo':''},
 ]
@@ -279,6 +298,8 @@ def parse_epoch(app,source,html):
  return items
 
 def parse_source(app,source,raw):
+ import publishers
+ if source.get('parser') in publishers.PARSERS:return publishers.parse(app,source,raw)
  if source['id']=='epoch-ai':return parse_epoch(app,source,raw)
  if source.get('parser')=='sitemap':return parse_sitemap(app,source,raw)
  if source.get('parser')=='coatue':return parse_coatue(app,source,raw)
@@ -289,7 +310,7 @@ def parse_source(app,source,raw):
  if source.get('parser'):return parse_product_page(app,source,raw)
  items=parse_feed(app,source,raw)
  if source.get('format'):
-  for item in items:item['format']=source['format']
+  for item in items:item['format']=source['format'];item['video']=''
  return items
 
 # Separate publisher channels: finance releases do not include Glass or Inspect.
