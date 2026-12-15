@@ -39,14 +39,21 @@ SOURCES=[
  {'id':'tbpn','name':'TBPN','module':'tbpn','feed':'https://feeds.transistor.fm/technology-brother','days':8},
  {'id':'openai','name':'OpenAI','module':'products','feed':'https://openai.com/news/rss.xml','days':120,'categories':['Product'],'logo':'/openai-logo.png'},
  {'id':'anthropic','name':'Anthropic','module':'products','page':'https://www.anthropic.com/news','parser':'anthropic','days':120,'logo':'/anthropic-logo.png'},
- {'id':'anthropic-release-notes','name':'Anthropic','module':'products','page':'https://support.claude.com/en/articles/12138966-release-notes?version=published','parser':'anthropic-release-notes','days':120,'logo':'/anthropic-logo.png'},
+ {'id':'anthropic-release-notes','name':'Anthropic','module':'products','page':'https://claude.com/changelog','parser':'anthropic-release-notes','days':120,'logo':'/anthropic-logo.png'},
  {'id':'cursor','name':'Cursor','module':'products','feed':'https://cursor.com/changelog/rss.xml','days':120,'logo':'/cursor-logo.png'},
- {'id':'nvidia','name':'NVIDIA','module':'products','feed':'https://blogs.nvidia.com/feed/','days':120,'title_keywords':['launch','introduc','unveil','release','available','debut'],'exclude_title_keywords':['geforce now','game ready','rtx remix'],'logo':'/nvidia-logo.png'},
- {'id':'amd','name':'AMD','module':'products','page':'https://newsroom.amd.com/category/ai/','parser':'amd','days':120,'title_keywords':['launch','introduc','unveil','release','available','debut','ROCm'],'logo':'/amd-logo.png'},
+ {'id':'nvidia','name':'NVIDIA','module':'products','feed':'https://blogs.nvidia.com/feed/','days':120,'title_keywords':['launch','introduc','unveil','release','available','debut','open models','open-source','new model'],'exclude_title_keywords':['geforce now','game ready','rtx remix'],'logo':'/nvidia-logo.png'},
+ {'id':'amd','name':'AMD','module':'products','page':'https://newsroom.amd.com/category/ai/','parser':'amd','days':120,'title_keywords':['launch','introduc','unveil','release','available','debut','ROCm','preview','bring npu support','developer platform'],'logo':'/amd-logo.png'},
  {'id':'deepmind','name':'Google DeepMind','module':'products','feed':'https://deepmind.google/blog/rss.xml','days':120,'title_keywords':['introduc','launch','release','available','debut','gemini','alphafold','imagen','veo'],'logo':'/deepmind-logo.png'},
  {'id':'mistral','name':'Mistral AI','module':'products','feed':'https://mistral.ai/news/rss','days':120,'include_keywords':['introduc','launch','release','agent','model','vibe','search','studio','mcp','ocr','voice','workflow'],'logo':'/mistral-logo.png'},
  {'id':'stripe','name':'Stripe','module':'products','feed':'https://stripe.com/blog/feed.rss','days':120,'title_keywords':['launch','introduc','release','available','new product','agent toolkit','ai product'],'logo':'/stripe-logo.png'},
  {'id':'ramp','name':'Ramp','module':'products','page':'https://ramp.com/product-releases','parser':'ramp','days':120,'logo':'/ramp-logo.png'},
+ {'id':'ramp-glass','name':'Ramp · Glass','module':'products','page':'https://support.ramp.com/glass-changelog/','parser':'dated-changelog','days':120,'logo':'/ramp-logo.png'},
+ {'id':'ramp-glass-desktop','name':'Ramp · Glass Desktop','module':'products','page':'https://support.ramp.com/glass-desktop-release-notes/','parser':'dated-changelog','days':120,'logo':'/ramp-logo.png'},
+ {'id':'ramp-glass-engineering','name':'Ramp · Glass Engineering','module':'products','page':'https://glass.ramp.com/news','parser':'glass-news','days':120,'logo':'/ramp-logo.png'},
+ {'id':'ramp-engineering','name':'Ramp · Engineering','module':'products','feed':'https://builders.ramp.com/feed.xml','days':120,'logo':'/ramp-logo.png','format':'Engineering update'},
+ {'id':'ramp-api','name':'Ramp · API','module':'products','feed':'https://docs.ramp.com/rss.xml','days':120,'logo':'/ramp-logo.png','format':'API update'},
+ {'id':'ramp-announcements','name':'Ramp · Product announcements','module':'products','page':'https://ramp.com/blog','parser':'ramp-announcements','days':120,'logo':'/ramp-logo.png'},
+ {'id':'ramp-inspect','name':'Ramp · Inspect','module':'products','page':'https://ramp.com/blog','parser':'ramp-inspect','days':120,'logo':'/ramp-logo.png'},
  {'id':'fed-policy','name':'Federal Reserve · Monetary policy','module':'economics','feed':'https://www.federalreserve.gov/feeds/press_monetary.xml','days':30,'logo':''},
  {'id':'fed-speeches','name':'Federal Reserve · Speeches','module':'economics','feed':'https://www.federalreserve.gov/feeds/speeches_and_testimony.xml','days':30,'logo':''},
 ]
@@ -207,6 +214,18 @@ def parse_anthropic(app,source,html):
 
 def parse_anthropic_release_notes(app,source,html):
  cutoff=datetime.now(timezone.utc)-timedelta(days=source.get('days',30));items=[];seen=set()
+ if 'data-post=' in html:
+  for block in re.findall(r'<article\b[^>]*data-post[^>]*>(.*?)</article>',html,re.S|re.I):
+   date=re.search(r'<span[^>]*postDate[^>]*>(.*?)</span>',block,re.S)
+   link=re.search(r'<h2[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>',block,re.S)
+   if not date or not link:raise ValueError('Claude changelog entry missing date/title')
+   published=datetime.strptime(clean_html_text(date[1]),'%b %d, %Y').replace(tzinfo=timezone.utc)
+   if published<cutoff:continue
+   description=re.search(r'<p[^>]*>(.*?)</p>',block,re.S)
+   url=urljoin('https://claude.com',link[1])
+   if url in seen:continue
+   seen.add(url);items.append(product_item(app,source,url,clean_html_text(link[2]),published,description[1] if description else ''))
+  return items
  body_match=re.search(r'<article\b[^>]*class="[^"]*DocsArticleBody[^"]*"[^>]*>(.*?)</article>',html,re.S|re.I)
  body=body_match.group(1) if body_match else html
  date_matches=list(re.finditer(r'<h3\b[^>]*>(?P<date>(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4})</h3>',body,re.I))
@@ -230,23 +249,17 @@ def parse_product_page(app,source,html):
  cutoff=datetime.now(timezone.utc)-timedelta(days=source.get('days',30));items=[];seen=set()
  if source['parser']=='anthropic-release-notes':return parse_anthropic_release_notes(app,source,html)
  if source['parser']=='anthropic':return parse_anthropic(app,source,html)
- if source['parser']=='ramp':
-  pattern=re.compile(r'\\"date\\":\\"(?P<date>\d{4}-\d{2}-\d{2})\\",\\"description\\":\\"(?P<description>.*?)\\".*?\\"name\\":\\"(?P<title>.*?)\\",\\"pathname\\":\\"(?P<path>/product-releases/[^\\"]+)',re.S)
-  for match in pattern.finditer(html):
-   published=datetime.fromisoformat(match['date']).replace(tzinfo=timezone.utc);url=urljoin(source['page'],match['path'])
-   if published>=cutoff and url not in seen:
-    seen.add(url);items.append(product_item(app,source,url,match['title'],published,match['description']))
-  return items
+ if source['parser']=='ramp':return parse_ramp_releases(app,source,html)
  parser=LinkCards();parser.feed(html)
  months='January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec'
  date_re=re.compile(r'(?P<date>(?:'+months+r')\s+\d{1,2},\s+\d{4})')
  for card in parser.cards:
   href=card['href'];text=' '.join(card['text'].split());match=date_re.search(text)
-  if not match or '/news/' not in href:continue
+  if not match or not ('/news/' in href or (source['id']=='amd' and href.startswith('https://www.amd.com/en/blogs/'))):continue
   published=datetime.strptime(match['date'],'%B %d, %Y' if len(match['date'].split()[0])>3 else '%b %d, %Y').replace(tzinfo=timezone.utc)
   url=urljoin(source['page'],href)
   if published<cutoff or url in seen:continue
-  title=' '.join(card['heading'].split())
+  title=' '.join(card['heading'].split()).lstrip('↗ ').strip()
   after=text[match.end():].strip();after=re.sub(r'^(Product|Artificial Intelligence|Software|Embedded|Data Center)\s+','',after)
   if not title:
    slug=href.rstrip('/').split('/')[-1];title=' '.join(x.capitalize() if x.lower() not in ('ai','amd') else x.upper() for x in slug.split('-'))
@@ -270,5 +283,97 @@ def parse_source(app,source,raw):
  if source.get('parser')=='sitemap':return parse_sitemap(app,source,raw)
  if source.get('parser')=='coatue':return parse_coatue(app,source,raw)
  if source.get('parser')=='sequoia':return parse_sequoia(app,source,raw)
+ if source.get('parser')=='dated-changelog':return parse_dated_changelog(app,source,raw)
+ if source.get('parser')=='glass-news':return parse_glass_news(app,source,raw)
+ if source.get('parser') in ('ramp-announcements','ramp-inspect'):return parse_ramp_announcements(app,source,raw)
  if source.get('parser'):return parse_product_page(app,source,raw)
- return parse_feed(app,source,raw)
+ items=parse_feed(app,source,raw)
+ if source.get('format'):
+  for item in items:item['format']=source['format']
+ return items
+
+# Separate publisher channels: finance releases do not include Glass or Inspect.
+DATE_HEADING=r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}'
+
+def parse_dated_changelog(app,source,raw):
+ body=re.search(r'<article\b[^>]*>(.*?)</article>',raw,re.S|re.I)
+ body=body.group(1) if body else raw
+ headings=list(re.finditer(r'<h2\b[^>]*id="([^"]+)"[^>]*>(.*?)</h2>',body,re.S|re.I))
+ items=[];recognized=0;cutoff=datetime.now(timezone.utc)-timedelta(days=source['days'])
+ for index,heading in enumerate(headings):
+  label=clean_html_text(heading[2]);date=re.search(DATE_HEADING,label)
+  if not date:continue
+  recognized+=1;published=datetime.strptime(date[0],'%B %d, %Y').replace(tzinfo=timezone.utc)
+  if published<cutoff:continue
+  section=body[heading.end():headings[index+1].start() if index+1<len(headings) else len(body)]
+  paragraphs=re.findall(r'<(?:p|li)\b[^>]*>(.*?)</(?:p|li)>',section,re.S|re.I)
+  if not paragraphs:raise ValueError('Dated changelog entry has no release details')
+  # One release per dated batch, linked to the publisher's actual anchor.
+  titles=[clean_html_text(x) for x in re.findall(r'<p>\s*<strong>(.*?)</strong>',section,re.S|re.I)]
+  title=(source['name'].split(' · ')[-1]+': '+ '; '.join(title.rstrip('.') for title in titles[:2])) if titles else label
+  item=product_item(app,source,source['page']+'#'+heading[1],title,published,'\n'.join(clean_html_text(x) for x in paragraphs))
+  item['changes']=[clean_html_text(x) for x in paragraphs];items.append(item)
+ if not recognized:raise ValueError('Publisher changelog structure changed; no dated headings found')
+ return items
+
+def parse_glass_news(app,source,raw):
+ items=[];recognized=0;cutoff=datetime.now(timezone.utc)-timedelta(days=source['days'])
+ for block in re.findall(r'<li\b[^>]*>(.*?)</li>',raw,re.S|re.I):
+  date=re.search(r'<time\b[^>]*datetime="([^"]+)"',block,re.I)
+  title=re.search(r'<h3\b[^>]*>(.*?)</h3>',block,re.S|re.I)
+  link=re.search(r'href="(/news/[^"]+)"',block)
+  if not (date and title and link):continue
+  recognized+=1
+  if not re.search(r'<span[^>]*>Engineering</span>',block):continue
+  published=datetime.fromisoformat(date[1]).replace(tzinfo=timezone.utc)
+  if published<cutoff:continue
+  description=re.search(r'<p\b[^>]*>(.*?)</p>',block,re.S|re.I)
+  item=product_item(app,source,urljoin(source['page'],link[1]),clean_html_text(title[1]),published,description[1] if description else '')
+  item['format']='Engineering update';items.append(item)
+ if not recognized:raise ValueError('Glass news listing structure changed')
+ return items
+
+def parse_ramp_releases(app,source,raw):
+ # Decode Next's string payloads, then decode individual objects. Property order,
+ # escaped quotes, and nested fields must not change the resulting records.
+ streams=[raw]
+ for match in re.finditer(r'self\.__next_f\.push\((\[.*?\])\)</script>',raw,re.S):
+  try:
+   value=json.loads(match[1])
+   streams.extend(x for x in value if isinstance(x,str))
+  except (ValueError,TypeError):continue
+ items={};recognized=0;cutoff=datetime.now(timezone.utc)-timedelta(days=source['days']);decoder=json.JSONDecoder()
+ for stream in streams:
+  for match in re.finditer(r'\{(?=[^{}]{0,200}"_type"\s*:\s*"productRelease")',stream):
+   try:value,_=decoder.raw_decode(stream[match.start():])
+   except ValueError:continue
+   if not all(value.get(k) for k in ('date','name','pathname')):continue
+   recognized+=1;published=datetime.fromisoformat(value['date']).replace(tzinfo=timezone.utc)
+   if published<cutoff:continue
+   url=urljoin(source['page'],value['pathname'])
+   items[url]=product_item(app,source,url,value['name'],published,value.get('description',''))
+ if not recognized:raise ValueError('Ramp release catalog structure changed')
+ return list(items.values())
+
+def parse_ramp_announcements(app,source,raw):
+ parser=LinkCards();parser.feed(raw)
+ if source['id']=='ramp-inspect':
+  urls=[urljoin(source['page'],c['href']) for c in parser.cards if c['href'].startswith('/blog/') and c['heading'] and 'inspect' in c['href']]
+ else:
+  urls=[urljoin(source['page'],c['href']) for c in parser.cards if c['href'].startswith('/blog/') and c['heading'] and re.search(r'\bintroducing\b|\bnow live\b|\bnew on ramp\b',c['heading'],re.I) and 'inspect' not in c['href']]
+ if not urls:raise ValueError('Ramp announcement listing has no matching article links')
+ items=[];cutoff=datetime.now(timezone.utc)-timedelta(days=source['days'])
+ for url in dict.fromkeys(urls):
+  page=fetch(url)
+  # Structured publication time, never sitemap lastmod or fetch time.
+  decoded=page.replace('\\"','"')
+  date=re.search(r'"datePublished"\s*:\s*"([^"]+)"',decoded)
+  title=re.search(r'<h1\b[^>]*>(.*?)</h1>',page,re.S|re.I)
+  if not date or not title:raise ValueError('Ramp article missing publication date or title')
+  published=datetime.fromisoformat(date[1].replace('Z','+00:00')).astimezone(timezone.utc)
+  if published<cutoff:continue
+  description=re.search(r'<meta\b[^>]*name="description"[^>]*content="([^"]*)"',page,re.I)
+  item=product_item(app,source,url,clean_html_text(title[1]),published,html_module.unescape(description[1]) if description else '')
+  item['format']='Product guide' if 'vs-inspect' in url else 'Product announcement'
+  items.append(item)
+ return items

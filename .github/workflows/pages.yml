@@ -21,6 +21,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Test publisher collectors
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
       - name: Refresh public listings
         run: python3 scripts/refresh.py shared-state.json
       - name: Preserve captured history
