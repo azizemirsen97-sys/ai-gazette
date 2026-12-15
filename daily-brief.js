@@ -19,11 +19,10 @@
  }
  window.dailyBriefHome=()=>{
   if(!edition)return '<section class="daily-brief"><header class="daily-heading"><h2>Today’s brief</h2></header><p class="daily-unavailable">'+(failed?'The daily edition is unavailable. Please check back shortly.':'Preparing the daily edition…')+'</p></section>';
-  const stale=Date.now()-Date.parse(edition.generated_at)>4*60*60*1000;
-  const paused=edition.refresh_status==='paused', delayed=edition.refresh_status==='delayed';
-  const label=stale||failed||delayed?'Last successful edition':'Updated';
+  const delayed=edition.next_refresh_at&&Date.now()>Date.parse(edition.next_refresh_at)+90*60*1000;
+  const label=delayed?'Last updated':'Updated';
   const groups=columns(edition.categories);
-  return `<section class="daily-brief" aria-label="Daily news brief"><header class="daily-heading"><h2>Today’s brief</h2><span>${label} ${escape(displayDate(edition.generated_at))} · ${paused?'Automatic updates paused — awaiting publisher API setup':stale||delayed?'Refresh delayed':'Every 3 hours'}</span></header><div class="daily-columns" style="--daily-columns:${groups.length}">${groups.map(group=>`<div class="daily-column">${group.map(c=>`<section class="daily-category"><h3>${escape(c.name)}</h3><ul>${c.stories.map(s=>`<li><a href="${escape(validURL(s.url))}" target="_blank" rel="noopener noreferrer" title="${escape(s.source)} · ${escape(displayDate(s.published_at))}">${escape(s.text)}</a></li>`).join('')}</ul></section>`).join('')}</div>`).join('')}</div></section>`;
+  return `<section class="daily-brief" aria-label="Daily news brief"><header class="daily-heading"><h2>Today’s brief</h2><span>${label} ${escape(displayDate(edition.generated_at))} · 9 AM & 6 PM ET${delayed?' · Refresh delayed':''}</span></header><div class="daily-columns" style="--daily-columns:${groups.length}">${groups.map(group=>`<div class="daily-column">${group.map(c=>`<section class="daily-category"><h3>${escape(c.name)}</h3><ul>${c.stories.map(s=>`<li><a href="${escape(validURL(s.url))}" target="_blank" rel="noopener noreferrer" title="${escape(s.source)} · ${escape(displayDate(s.published_at))}">${escape(s.text)}</a></li>`).join('')}</ul></section>`).join('')}</div>`).join('')}</div></section>`;
  };
  async function load(){
   try{

@@ -2,9 +2,8 @@
   "version": 1,
   "date": "2026-12-15",
   "generated_at": "2026-12-15T19:38:47.160378+00:00",
-  "next_refresh_at": null,
+  "next_refresh_at": "2026-12-15T23:00:00+00:00",
   "editorial_mode": "assistant_curated",
-  "refresh_status": "paused",
   "categories": [
     {
       "name": "AI",
@@ -219,5 +218,10 @@
       "status": "not_configured",
       "count": 0
     }
-  ]
+  ],
+  "schedule": {
+    "timezone": "America/New_York",
+    "morning": "09:00",
+    "evening": "18:00"
+  }
 }

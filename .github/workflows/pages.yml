@@ -26,30 +26,11 @@ jobs:
         run: python3 -m unittest discover -s scripts -p 'test_*.py'
       - name: Refresh public listings
         run: python3 scripts/refresh.py shared-state.json
-      - name: Refresh daily brief
-        id: brief
-        continue-on-error: true
-        env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
-        run: python3 scripts/daily_brief.py --output daily-brief.json
-      - name: Mark delayed brief
-        if: steps.brief.outcome == 'failure'
-        run: |
-          python3 - <<'PYTHON'
-          import json
-          from pathlib import Path
-          p=Path('daily-brief.json')
-          edition=json.loads(p.read_text())
-          edition['refresh_status']='delayed'
-          p.write_text(json.dumps(edition,ensure_ascii=False,indent=2)+'\n')
-          PYTHON
-          echo "::warning::Daily brief refresh failed; last successful edition retained. Check API configuration and billing."
       - name: Preserve captured history
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add shared-state.json daily-brief.json
+          git add shared-state.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public source listings"
             git push
