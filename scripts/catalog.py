@@ -30,6 +30,7 @@ SOURCES=[
  {'id':'khosla-ventures','name':'Khosla Ventures','module':'authorities','feed':'https://www.youtube.com/feeds/videos.xml?channel_id=UCF92qR15QflJFGO7c_PeT-g','days':30,'logo':'https://yt3.googleusercontent.com/1MIsy9RWNLd6WI-B7Fy-vblrkyuXXv1xevfLGd35pesZBWyucNrMMXzAgDOstc0K7_nl4J4pRg=s200-c-k-c0x00ffffff-no-rj'},
  {'id':'coatue','name':'Coatue Management','module':'authorities','page':'https://www.coatue.com/api/articles','extra_pages':['https://www.coatue.com/insights','https://www.coatue.com/keynotes'],'parser':'coatue','days':730,'logo':'https://yt3.googleusercontent.com/AnfLsLJsZ-SbIvyz9e7Dx0UxdmieuP6lEVEnDFU3C_vNZf_aGwA1x5K2UG_a9I6ns3YP6SP35Qg=s200-c-k-c0x00ffffff-no-rj'},
  {'id':'coatue-takes','name':'Coatue · C:\\Takes','module':'authorities','page':'https://www.coatue.com/api/quick-takes','parser':'coatue','days':730,'logo':''},
+ {'id': 'coatue-video', 'name': 'Coatue · Videos', 'module': 'authorities', 'feed': 'https://www.youtube.com/feeds/videos.xml?channel_id=UCTmO4rZTiewgZVjq2YegoYw', 'days': 730, 'logo': ''},
  {'id':'20vc','name':'20VC','module':'figures','feed':'https://rss.libsyn.com/shows/61840/destinations/240976.xml','days':30,'logo':'/20vc-logo.jpg'},
  {'id':'uncapped','name':'Uncapped with Jack Altman','module':'figures','feed':'https://anchor.fm/s/1156f1c04/podcast/rss','days':30,'logo':'/uncapped-logo.jpg'},
  {'id':'david-senra','name':'David Senra','module':'figures','feed':'https://feeds.megaphone.fm/david-senra','days':30,'logo':'/david-senra-logo.jpg'},
