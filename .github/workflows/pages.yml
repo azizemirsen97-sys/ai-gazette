@@ -25,7 +25,9 @@ jobs:
       - name: Test publisher collectors
         run: python3 -m unittest discover -s scripts -p 'test_*.py'
       - name: Test private analysis responses
-        run: node scripts/test_deep_dive.cjs
+        run: |
+          node scripts/test_deep_dive.cjs
+          node scripts/test_following.cjs
       - name: Refresh public listings
         run: python3 scripts/refresh.py shared-state.json
       - name: Preserve captured history
