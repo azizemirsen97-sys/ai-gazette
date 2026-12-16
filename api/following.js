@@ -40,7 +40,7 @@ async function perform(body,authorization,origin,fetcher=fetch) {
  if(body.expected_user && body.expected_user!==me.data.id)throw Error('Your X account changed. Reconnect before collecting.');
  const pages=[];let next;
  for(let i=0;i<MAX_PAGES;i++){
-  const params=new URLSearchParams({max_results:'100',start_time:start,end_time:end,exclude:'retweets',expansions:'author_id','tweet.fields':'created_at,author_id,public_metrics,conversation_id,referenced_tweets,note_tweet','user.fields':'username,name,public_metrics,protected'});
+  const params=new URLSearchParams({max_results:'100',start_time:start,end_time:end,exclude:'retweets,replies',expansions:'author_id','tweet.fields':'created_at,author_id,public_metrics,conversation_id,referenced_tweets,note_tweet','user.fields':'username,name,public_metrics,protected'});
   if(next)params.set('pagination_token',next);
   const page=await xJSON(`/2/users/${me.data.id}/timelines/reverse_chronological?${params}`,{headers},fetcher);
   if(page.errors?.length)throw Error('X returned an incomplete timeline response. Your last saved edition has been kept.');
