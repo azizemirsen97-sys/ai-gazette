@@ -29,6 +29,6 @@ assert.equal(handler.allowed('https://evil.example'),false);assert.equal(handler
  const element={innerHTML:'',querySelector:(s)=>elements[s]||(elements[s]={}),showModal(){},close(){}};
  const window={FollowingCore:C,addEventListener(){}};
  const context={window,localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},document:{createElement:()=>element,body:{append(){}},addEventListener(){}},location:{origin:'https://thefrontiergazette.com',search:''},URLSearchParams,Date,fetch:()=>{network++;throw Error('Unexpected paid request')}};
- vm.createContext(context);vm.runInContext(fs.readFileSync('x-brief.js','utf8'),context);window.refreshXBrief();assert.equal(network,0);assert(window.xBriefHome().includes('From your following'));assert(!window.xBriefHome().includes('public X posts'));
+ vm.createContext(context);vm.runInContext(fs.readFileSync('x-brief.js','utf8'),context);window.refreshXBrief();assert.equal(network,0);assert(window.xBriefHome().includes('Yesterday from your following'));assert(!window.xBriefHome().includes('public X posts'));
  console.log('Following checks passed: DST windows, deduplication, citations, OAuth boundaries, pagination cap, errors, zero background calls.');
 })().catch(e=>{console.error(e);process.exitCode=1});
