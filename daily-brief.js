@@ -13,7 +13,7 @@
   // Allocate whole categories by estimated text height; no forced card heights.
   for(const category of categories){
    const index=weights.indexOf(Math.min(...weights));groups[index].push(category);
-   weights[index]+=2+category.stories.reduce((sum,s)=>sum+Math.ceil(s.text.length/(count===1?60:43))+.6,0);
+   weights[index]+=2+category.stories.reduce((sum,s)=>sum+Math.ceil((s.text.length+(s.source||'Source').length+3)/(count===1?60:43))+.6,0);
   }
   return groups;
  }
@@ -22,7 +22,7 @@
   const delayed=edition.next_refresh_at&&Date.now()>Date.parse(edition.next_refresh_at)+90*60*1000;
   const label=delayed?'Last updated':'Updated';
   const groups=columns(edition.categories);
-  return `<section class="daily-brief" aria-label="Daily news brief"><header class="daily-heading"><h2>Today’s brief</h2><span>${label} ${escape(displayDate(edition.generated_at))} · 9 AM & 6 PM ET${delayed?' · Refresh delayed':''}</span></header><div class="daily-columns" style="--daily-columns:${groups.length}">${groups.map(group=>`<div class="daily-column">${group.map(c=>`<section class="daily-category"><h3>${escape(c.name)}</h3><ul>${c.stories.map(s=>`<li><a href="${escape(validURL(s.url))}" target="_blank" rel="noopener noreferrer" title="${escape(s.source)} · ${escape(displayDate(s.published_at))}">${escape(s.text)}</a></li>`).join('')}</ul></section>`).join('')}</div>`).join('')}</div></section>`;
+  return `<section class="daily-brief" aria-label="Daily news brief"><header class="daily-heading"><h2>Today’s brief</h2><span>${label} ${escape(displayDate(edition.generated_at))} · 9 AM & 6 PM ET${delayed?' · Refresh delayed':''}</span></header><div class="daily-columns" style="--daily-columns:${groups.length}">${groups.map(group=>`<div class="daily-column">${group.map(c=>`<section class="daily-category"><h3>${escape(c.name)}</h3><ul>${c.stories.map(s=>`<li><a href="${escape(validURL(s.url))}" target="_blank" rel="noopener noreferrer" title="${escape(s.source)} · ${escape(displayDate(s.published_at))}">${escape(s.text)}</a> <a class="daily-source" href="${escape(validURL(s.url))}" target="_blank" rel="noopener noreferrer">— ${escape(s.source||'Source')}</a></li>`).join('')}</ul></section>`).join('')}</div>`).join('')}</div></section>`;
  };
  async function load(){
   try{

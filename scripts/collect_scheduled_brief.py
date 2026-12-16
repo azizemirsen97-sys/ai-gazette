@@ -18,6 +18,6 @@ def main():
  args=parser.parse_args();now=datetime.now(timezone.utc);start,end=window(now,args.edition)
  candidates,health=brief.collect(end)
  candidates=[row for row in candidates if start<=brief.timestamp(row['published_at'])<end]
- brief.atomic_write(args.output,{'collected_at':now.isoformat(),'window_start':start.isoformat(),'window_end':end.isoformat(),'candidates':candidates,'sources':health})
+ brief.atomic_write(args.output,{'collected_at':now.isoformat(),'window_start':start.isoformat(),'window_end':end.isoformat(),'candidates':candidates,'sources':health,'required_research':brief.RESEARCH_SOURCES})
  print('Collected',len(candidates),'candidates; window',start.isoformat(),end.isoformat())
 if __name__=='__main__':main()

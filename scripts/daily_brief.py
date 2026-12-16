@@ -17,7 +17,19 @@ import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
 UTC = timezone.utc
+# Reuters blocks automated page fetching; the scheduled editor must research it separately.
+RESEARCH_SOURCES = [
+    {'id': 'reuters-tech', 'name': 'Reuters Technology',
+     'url': 'https://www.reuters.com/technology/',
+     'query': 'site:reuters.com/technology/',
+     'instruction': 'Search within the coverage window; verify original publication time and use the direct Reuters article URL. Report inaccessible evidence, never invent a candidate.'},
+]
 SOURCES = [
+    ('nyt-tech', 'NYT Technology', 'https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml', 'publisher'),
+    ('ft-tech', 'FT Technology', 'https://www.ft.com/technology?format=rss', 'publisher'),
+    ('wired-ai', 'WIRED AI', 'https://www.wired.com/feed/tag/ai/latest/rss', 'publisher'),
+    ('mit-tech-review', 'MIT Technology Review', 'https://www.technologyreview.com/feed/', 'publisher'),
+    ('bloomberg-tech', 'Bloomberg Tech', 'https://www.bloomberg.com/feeds/technology/news.rss', 'publisher'),
     ('bloomberg-markets', 'Bloomberg Markets', 'https://www.bloomberg.com/feeds/markets/news.rss', 'publisher'),
     ('bbc-business', 'BBC Business', 'https://feeds.bbci.co.uk/news/business/rss.xml', 'publisher'),
     ('bbc-tech', 'BBC Technology', 'https://feeds.bbci.co.uk/news/technology/rss.xml', 'publisher'),
