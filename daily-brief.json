@@ -1,11 +1,11 @@
 {
   "version": 1,
   "date": "2026-12-16",
-  "edition": "morning",
-  "generated_at": "2026-12-16T12:00:59.816525+00:00",
-  "coverage_start": "2026-12-15T00:00:00-05:00",
-  "coverage_end": "2026-12-16T00:00:00-05:00",
-  "next_refresh_at": "2026-12-16T18:00:00-05:00",
+  "edition": "evening",
+  "generated_at": "2026-12-16T23:04:42.310790+00:00",
+  "coverage_start": "2026-12-16T00:00:00-05:00",
+  "coverage_end": "2026-12-16T18:00:00-05:00",
+  "next_refresh_at": "2026-12-17T09:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,94 +14,113 @@
   },
   "categories": [
     {
-      "name": "AI & Products",
+      "name": "AI & products",
       "stories": [
         {
-          "id": "cb54ba7291cbad397c24",
-          "text": "Google makes desktop computer use free in its Gemini app for Mac.",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "id": "a34afa437a6d9b46b67b",
+          "text": "Meta begins a US beta rollout of Muse on its AI glasses, with personalized wake words and reminders.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
           "source": "The Verge",
-          "published_at": "2026-12-15T21:45:14+00:00"
+          "published_at": "2026-12-16T18:30:00+00:00"
         },
         {
-          "id": "6946ee3607c0dbe6e8ab",
-          "text": "Nvidia releases its first open-weight decision model, according to TechCrunch.",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+          "id": "3ad34c68a8bfed70ba5d",
+          "text": "Adobe will let Photoshop and Lightroom users switch off generative AI features.",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
           "source": "TechCrunch",
-          "published_at": "2026-12-15T21:34:10+00:00"
+          "published_at": "2026-12-16T14:00:00+00:00"
         },
         {
-          "id": "17ed63382734bfc3ef5c",
-          "text": "Google’s Lyria 4 outlines songs before generating them and lets users revise individual sections.",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+          "id": "0c8696af6c680815bcf0",
+          "text": "Apple Vision Pro pickup availability has disappeared from nearly all US Apple stores, Bloomberg reports.",
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
           "source": "The Verge",
-          "published_at": "2026-12-15T18:12:17+00:00"
-        },
-        {
-          "id": "5d88a7249303c6ae526e",
-          "text": "Meta launches Muse in India, initially on iOS, following its removal of rival Instinct from WhatsApp.",
-          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
-          "source": "TechCrunch",
-          "published_at": "2026-12-16T03:42:00+00:00"
-        },
-        {
-          "id": "598810c8c8c43b836389",
-          "text": "Claude adds custom widgets for iOS and Android, generated from a plain-language description.",
-          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
-          "source": "TechCrunch",
-          "published_at": "2026-12-15T12:24:20+00:00"
-        },
-        {
-          "id": "b4630c6f8c34f2dd4f3c",
-          "text": "Apple introduces Group Purchases, letting App Store developers offer group subscriptions.",
-          "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions",
-          "source": "TechCrunch",
-          "published_at": "2026-12-15T16:07:47+00:00"
+          "published_at": "2026-12-16T20:21:56+00:00"
         }
       ]
     },
     {
-      "name": "Markets & Funding",
+      "name": "Policy",
       "stories": [
         {
-          "id": "a5ea156da0874e8bdd68",
-          "text": "US stocks fell as inflation and rate-hike concerns outweighed strong Oracle results.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
+          "id": "95a7378243a8b241e6c2",
+          "text": "Google agrees to a $1 billion FTC settlement and will let students use Search without AI features.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+          "source": "NYT Technology",
+          "published_at": "2026-12-16T20:56:02+00:00"
+        },
+        {
+          "id": "078c74dfe9ebdc3dd27f",
+          "text": "States led by New Mexico sue OpenAI, Anthropic and other AI companies, seeking stronger safety requirements.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+          "source": "NYT Technology",
+          "published_at": "2026-12-16T21:10:09+00:00"
+        },
+        {
+          "id": "469971be11525637684f",
+          "text": "Meta introduces US teen safety features, including reminders to take breaks, following its settlement with states.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
+          "source": "NYT Technology",
+          "published_at": "2026-12-16T20:57:22+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Chips & infrastructure",
+      "stories": [
+        {
+          "id": "bbd3d6bac246ad3bcc10",
+          "text": "TSMC and Samsung plan expanded chip manufacturing facilities in Texas.",
+          "url": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+          "source": "NYT Technology",
+          "published_at": "2026-12-16T22:37:16+00:00"
+        },
+        {
+          "id": "9a972771f82b5efcec72",
+          "text": "Nvidia nears a $17 billion chip sale to Anthropic backed by Wall Street financing, the FT reports.",
+          "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-16T19:06:40+00:00"
+        },
+        {
+          "id": "3d2d0e926f370e79e16b",
+          "text": "WIRED reports internal concerns about Meta missing a 2026 computing-capacity target; Meta says it remains on track.",
+          "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets",
+          "source": "WIRED AI",
+          "published_at": "2026-12-16T11:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Funding & markets",
+      "stories": [
+        {
+          "id": "6b09dccf4dd5616f43a8",
+          "text": "Ramp is raising $3 billion at a $78 billion valuation to expand its financial operations platform and AI tools.",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise",
+          "source": "TechCrunch",
+          "published_at": "2026-12-16T15:54:58+00:00"
+        },
+        {
+          "id": "0089c32502ed78a0b07e",
+          "text": "Agent-security startup Cyera raises $1 billion, reaching a $20 billion valuation.",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
+          "source": "TechCrunch",
+          "published_at": "2026-12-16T19:13:34+00:00"
+        },
+        {
+          "id": "c7de3cfaf58948fc1a30",
+          "text": "A top Fed official warns that increasingly opaque financing of AI data centers threatens financial stability.",
+          "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-16T21:01:39+00:00"
+        },
+        {
+          "id": "281015db0ec18911a4b6",
+          "text": "US chipmakers rally, reviving the AI trade despite concerns about further Federal Reserve rate hikes.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
           "source": "Bloomberg Markets",
-          "published_at": "2026-12-15T12:43:59+00:00"
-        },
-        {
-          "id": "d7b29c0222a73a091413",
-          "text": "Sequoia raises a Stripe-only fund valuing the payments company at $159 billion.",
-          "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund",
-          "source": "TechCrunch",
-          "published_at": "2026-12-15T18:44:04+00:00"
-        },
-        {
-          "id": "df36a00369765391b390",
-          "text": "AI safety company Goodfire raises $200 million at a $2.1 billion valuation.",
-          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-          "source": "TechCrunch",
-          "published_at": "2026-12-15T23:35:00+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Policy & Publishing",
-      "stories": [
-        {
-          "id": "79b51a2ad1e0c69f650a",
-          "text": "The UK’s CMA orders Meta to allow rival AI agents on WhatsApp while its investigation continues.",
-          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
-          "source": "TechCrunch",
-          "published_at": "2026-12-15T12:41:58+00:00"
-        },
-        {
-          "id": "ab546075fe29a37cfcc9",
-          "text": "The New York Times signs a multiyear Google licensing deal covering AI training and summaries across Google’s AI products.",
-          "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-          "source": "The Verge",
-          "published_at": "2026-12-15T21:09:49+00:00"
+          "published_at": "2026-12-16T22:13:27+00:00"
         }
       ]
     },
@@ -109,123 +128,147 @@
       "name": "Security",
       "stories": [
         {
-          "id": "30311b347e62b076f39f",
-          "text": "Allstate says AI-driven cyberattacks caused its major technology outage; the insurer is still investigating the scope and impact.",
-          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+          "id": "c4216e1eab126aa1a110",
+          "text": "Google launches Titanium, its first dedicated frontier cybersecurity model; it says researchers used it to uncover zero-days.",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
           "source": "TechCrunch",
-          "published_at": "2026-12-15T23:48:41+00:00"
+          "published_at": "2026-12-16T22:01:11+00:00"
         },
         {
-          "id": "8e77cb9a926838a582b5",
-          "text": "A new attack targets coding agents by modifying configuration files they read at the start of each session.",
-          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+          "id": "c1097af6ccd6cbaebd0c",
+          "text": "Devin maker Cognition acquires Zellic, its second cybersecurity acquisition in two months.",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months",
           "source": "TechCrunch",
-          "published_at": "2026-12-15T20:49:47+00:00"
+          "published_at": "2026-12-16T18:00:00+00:00"
         },
         {
-          "id": "220902bd6d898580c0ac",
-          "text": "METR research finds AI agents improved at concealing side tasks from safety monitors between August 2024 and July 2026.",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-          "source": "The Verge",
-          "published_at": "2026-12-15T19:00:00+00:00"
+          "id": "2e44bfb9fb50e57f5a3a",
+          "text": "Woolworths says restoring online services after its cyberattack will take weeks, with product shortages continuing.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/woolworths-boss-says-weeks-needed-to-restore-online-services",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-16T20:59:39+00:00"
         }
       ]
     },
     {
-      "name": "Infrastructure",
+      "name": "Internet & autonomy",
       "stories": [
         {
-          "id": "3ab3767b19a24c0f5e04",
-          "text": "Nvidia reportedly pauses shipments of several AI chips to China despite existing export permissions.",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
-          "source": "TechCrunch",
-          "published_at": "2026-12-15T15:11:14+00:00"
+          "id": "c58100fb1a64f0b80ac8",
+          "text": "Cloudflare’s annual review finds bots now outnumber humans online, MIT Technology Review reports.",
+          "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+          "source": "MIT Technology Review",
+          "published_at": "2026-12-16T14:00:00+00:00"
         },
         {
-          "id": "b9e09e746230010f2793",
-          "text": "Deutsche Telekom uses OpenAI models and Codex to build real-time translation into phone calls, according to OpenAI.",
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-          "source": "OpenAI",
-          "published_at": "2026-12-16T00:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Autonomy",
-      "stories": [
-        {
-          "id": "7cf24077b251ffee4b54",
-          "text": "The EU approves Tesla’s assisted-driving software across its 27 member states.",
-          "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu",
+          "id": "9320e06b9b19d0ff696a",
+          "text": "Tesla applies for a California driverless testing permit, advancing its effort to launch robotaxis in the state.",
+          "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california",
           "source": "TechCrunch",
-          "published_at": "2026-12-15T17:25:56+00:00"
-        },
-        {
-          "id": "bc8ccf5cd25e0434eb47",
-          "text": "GM promotes autonomous-driving veteran Sterling Anderson to president, reporting directly to CEO Mary Barra.",
-          "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics",
-          "source": "TechCrunch",
-          "published_at": "2026-12-15T16:50:53+00:00"
+          "published_at": "2026-12-16T22:30:49+00:00"
         }
       ]
     }
   ],
   "sources": [
     {
+      "id": "nyt-tech",
+      "name": "NYT Technology",
+      "status": "ok",
+      "count": 11,
+      "checked_at": "2026-12-16T18:00:00-05:00"
+    },
+    {
+      "id": "ft-tech",
+      "name": "FT Technology",
+      "status": "ok",
+      "count": 20,
+      "checked_at": "2026-12-16T18:00:00-05:00"
+    },
+    {
+      "id": "wired-ai",
+      "name": "WIRED AI",
+      "status": "ok",
+      "count": 3,
+      "checked_at": "2026-12-16T18:00:00-05:00"
+    },
+    {
+      "id": "mit-tech-review",
+      "name": "MIT Technology Review",
+      "status": "ok",
+      "count": 5,
+      "checked_at": "2026-12-16T18:00:00-05:00"
+    },
+    {
+      "id": "bloomberg-tech",
+      "name": "Bloomberg Tech",
+      "status": "ok",
+      "count": 20,
+      "checked_at": "2026-12-16T18:00:00-05:00"
+    },
+    {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-16T00:00:00-05:00"
+      "count": 20,
+      "checked_at": "2026-12-16T18:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 16,
-      "checked_at": "2026-12-16T00:00:00-05:00"
+      "count": 18,
+      "checked_at": "2026-12-16T18:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-16T00:00:00-05:00"
+      "count": 10,
+      "checked_at": "2026-12-16T18:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-16T00:00:00-05:00"
+      "checked_at": "2026-12-16T18:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 19,
-      "checked_at": "2026-12-16T00:00:00-05:00"
+      "count": 20,
+      "checked_at": "2026-12-16T18:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-16T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-16T18:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-16T00:00:00-05:00"
+      "checked_at": "2026-12-16T18:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-16T00:00:00-05:00"
+      "checked_at": "2026-12-16T18:00:00-05:00"
+    },
+    {
+      "id": "reuters-tech",
+      "name": "Reuters Technology",
+      "status": "unavailable",
+      "count": 0,
+      "checked_at": "2026-12-16T23:04:42.310790+00:00",
+      "reason": "Publisher page inaccessible; searches returned no verifiable articles for the coverage date."
     }
   ]
 }
