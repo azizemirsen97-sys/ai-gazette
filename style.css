@@ -84,3 +84,9 @@ nav{flex-wrap:wrap}.connection{white-space:nowrap}
 
 .masthead-block{text-align:center;padding:12px 0 17px}.masthead-block .masthead{padding:0}.masthead-byline{margin-top:-8px;font-size:10px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;color:var(--red)}.masthead-note{max-width:620px;margin:8px auto 0;font:italic 15px/1.45 Georgia,'Times New Roman',serif;color:var(--muted)}
 @media(max-width:720px){.masthead-block{padding:18px 0 16px}.masthead-byline{margin-top:-2px;font-size:9px;letter-spacing:1.5px}.masthead-note{max-width:34rem;margin-top:7px;font-size:13px;line-height:1.4}}
+
+/* Center the navigation action independently of the side controls. */
+.edition{justify-content:center}.edition>span{font:italic 15px Georgia;letter-spacing:0;text-align:center!important}
+nav{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+nav>#customize-open{justify-self:center}nav>#connection{justify-self:end}
+@media(max-width:720px){nav{grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding-bottom:12px}nav>#customize-open{grid-column:1/-1;grid-row:2}nav>#connection{grid-column:2;grid-row:1}nav>div{grid-column:1;grid-row:1}}
