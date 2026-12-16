@@ -28,10 +28,10 @@ SOURCES=[
  {'id':'sequoia','name':'Sequoia Capital','module':'authorities','feed':'https://sequoiacap.com/sitemap.xml','parser':'sequoia','days':45,'logo':'https://framerusercontent.com/images/ItZ3Og0z4GahXe5uWHqwk69EPRw.png'},
  {'id':'kleiner-perkins','name':'Kleiner Perkins','module':'authorities','feed':'https://www.kleinerperkins.com/feed/','days':30},
  {'id':'khosla-ventures','name':'Khosla Ventures','module':'authorities','feed':'https://www.youtube.com/feeds/videos.xml?channel_id=UCF92qR15QflJFGO7c_PeT-g','days':30,'logo':'https://yt3.googleusercontent.com/1MIsy9RWNLd6WI-B7Fy-vblrkyuXXv1xevfLGd35pesZBWyucNrMMXzAgDOstc0K7_nl4J4pRg=s200-c-k-c0x00ffffff-no-rj'},
- {'id':'coatue','name':'Coatue Management','module':'authorities','page':'https://www.coatue.com/','parser':'coatue','days':180,'logo':'https://yt3.googleusercontent.com/AnfLsLJsZ-SbIvyz9e7Dx0UxdmieuP6lEVEnDFU3C_vNZf_aGwA1x5K2UG_a9I6ns3YP6SP35Qg=s200-c-k-c0x00ffffff-no-rj'},
+ {'id':'coatue','name':'Coatue Management','module':'authorities','page':'https://www.coatue.com/api/articles','extra_pages':['https://www.coatue.com/insights','https://www.coatue.com/keynotes'],'parser':'coatue','days':730,'logo':'https://yt3.googleusercontent.com/AnfLsLJsZ-SbIvyz9e7Dx0UxdmieuP6lEVEnDFU3C_vNZf_aGwA1x5K2UG_a9I6ns3YP6SP35Qg=s200-c-k-c0x00ffffff-no-rj'},
+ {'id':'coatue-takes','name':'Coatue · C:\\Takes','module':'authorities','page':'https://www.coatue.com/api/quick-takes','parser':'coatue','days':730,'logo':''},
  {'id':'20vc','name':'20VC','module':'figures','feed':'https://rss.libsyn.com/shows/61840/destinations/240976.xml','days':30,'logo':'/20vc-logo.jpg'},
  {'id':'uncapped','name':'Uncapped with Jack Altman','module':'figures','feed':'https://anchor.fm/s/1156f1c04/podcast/rss','days':30,'logo':'/uncapped-logo.jpg'},
- {'id':'my-first-million','name':'My First Million','module':'figures','feed':'https://feeds.megaphone.fm/HS2300184645','days':30,'logo':'/my-first-million-logo.jpg'},
  {'id':'david-senra','name':'David Senra','module':'figures','feed':'https://feeds.megaphone.fm/david-senra','days':30,'logo':'/david-senra-logo.jpg'},
  {'id':'relentless','name':'Relentless','module':'figures','feed':'https://anchor.fm/s/e402cdc8/podcast/rss','days':30,'logo':'/relentless-logo.jpg'},
  {'id':'invest-like-the-best','name':'Invest Like the Best','module':'figures','feed':'https://feeds.megaphone.fm/CLS2859450455','days':30,'logo':'/invest-like-the-best-logo.jpg'},
@@ -159,22 +159,55 @@ def parse_sitemap(app,source,xml):
  return items
 
 def parse_coatue(app,source,html):
- match=re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>',html,re.S)
- if not match:raise ValueError('Publisher page did not contain its article catalog.')
- data=json.loads(html_module.unescape(match.group(1)));cutoff=datetime.now(timezone.utc)-timedelta(days=source.get('days',180));items=[];seen=set()
+ # Public endpoints used by Coatue's own Read more buttons. Fetch every page;
+ # a stalled/failed page must not masquerade as a complete collection.
+ if html.lstrip().startswith('{'):
+  data=json.loads(html);records=[];seen_records=set()
+  for page in range(100):
+   batch=data.get('items');total=data.get('total')
+   if not isinstance(batch,list) or not isinstance(total,int):raise ValueError('Invalid Coatue catalog')
+   if not batch and len(records)<total:raise ValueError('Incomplete Coatue pagination')
+   for entry in batch:
+    key=entry.get('slug')
+    if not key or key in seen_records:raise ValueError('Coatue pagination stalled')
+    seen_records.add(key);records.append(entry)
+   if len(records)>=total:break
+   data=json.loads(fetch(source['page']+'?skip='+str(len(records))))
+  else:raise ValueError('Coatue pagination exceeded limit')
+  data=records
+ else:
+  match=re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>',html,re.S)
+  if not match:raise ValueError('Publisher page did not contain its article catalog.')
+  data=json.loads(html_module.unescape(match.group(1)))
+ cutoff=datetime.now(timezone.utc)-timedelta(days=source.get('days',730));items=[];seen=set()
+ def richtext(value):
+  if isinstance(value,dict):return ' '.join([value.get('value','')]+[richtext(v) for k,v in value.items() if k=='content'])
+  if isinstance(value,list):return ' '.join(richtext(v) for v in value)
+  return ''
  def walk(value):
   if isinstance(value,dict):
-   if all(key in value for key in ('slug','heading','date','blogCategory')) and isinstance(value.get('blogCategory'),dict):
-    category=value['blogCategory'].get('slug','perspective');url='https://www.coatue.com/blog/'+category+'/'+value['slug']
-    try:published=datetime.fromisoformat(value['date'].replace('Z','+00:00')).astimezone(timezone.utc)
-    except (ValueError,TypeError):published=None
-    if published and published>=cutoff and url not in seen:
-     seen.add(url);description=value.get('subheading') or value.get('author') or ''
-     items.append(authority_item(app,source,url,value['heading'],published,description,'Video' if category=='video' else 'Publication'))
+   if all(key in value for key in ('slug','heading','date')):
+    category=(value.get('blogCategory') or {}).get('slug')
+    take=source['id']=='coatue-takes'
+    if category or take:
+     url=('https://www.coatue.com/c/takes/'+value['slug']) if take else (value.get('url') or 'https://www.coatue.com/blog/'+category+'/'+value['slug'])
+     try:published=datetime.fromisoformat(value['date'].replace('Z','+00:00')).astimezone(timezone.utc)
+     except (ValueError,TypeError):published=None
+     if published and published>=cutoff and url not in seen and urlparse(url).scheme=='https':
+      seen.add(url);description=richtext((value.get('content') or {}).get('json',{})) if take else (value.get('subheading') or value.get('author') or '')
+      title=value['heading']
+      if take and description.strip():title=description.strip().split('\n')[0][:220]
+      format='Research note' if take else ('Video' if category=='video' else 'Podcast' if category=='podcast' else 'Presentation' if 'deck' in title.lower() else 'Publication')
+      items.append(authority_item(app,source,url,title,published,description,format))
    for child in value.values():walk(child)
   elif isinstance(value,list):
    for child in value:walk(child)
- walk(data);return items
+ walk(data)
+ if html.lstrip().startswith('{'):
+  for page_url in source.get('extra_pages',[]):
+   for item in parse_coatue(app,source,fetch(page_url)):
+    if item['url'] not in seen:seen.add(item['url']);items.append(item)
+ return items
 
 def parse_sequoia(app,source,xml):
  root=ET.fromstring(xml);namespace='{http://www.sitemaps.org/schemas/sitemap/0.9}';cutoff=datetime.now(timezone.utc)-timedelta(days=source.get('days',45));items=[];older=0
