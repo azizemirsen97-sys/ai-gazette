@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-15",
-  "edition": "evening",
-  "generated_at": "2026-12-15T23:04:48.050956+00:00",
+  "date": "2026-12-16",
+  "edition": "morning",
+  "generated_at": "2026-12-16T12:00:59.816525+00:00",
   "coverage_start": "2026-12-15T00:00:00-05:00",
-  "coverage_end": "2026-12-15T18:00:00-05:00",
-  "next_refresh_at": "2026-12-16T09:00:00-05:00",
+  "coverage_end": "2026-12-16T00:00:00-05:00",
+  "next_refresh_at": "2026-12-16T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,11 +14,11 @@
   },
   "categories": [
     {
-      "name": "AI",
+      "name": "AI & Products",
       "stories": [
         {
           "id": "cb54ba7291cbad397c24",
-          "text": "Google makes computer use free in its Gemini app for Mac, with tasks running in a background window.",
+          "text": "Google makes desktop computer use free in its Gemini app for Mac.",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
           "source": "The Verge",
           "published_at": "2026-12-15T21:45:14+00:00"
@@ -32,33 +32,40 @@
         },
         {
           "id": "17ed63382734bfc3ef5c",
-          "text": "Google’s Lyria 4 outlines song structure before generation and supports revisions to individual sections.",
+          "text": "Google’s Lyria 4 outlines songs before generating them and lets users revise individual sections.",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
           "source": "The Verge",
           "published_at": "2026-12-15T18:12:17+00:00"
         },
         {
-          "id": "7c5a6b862d6d7901e458",
-          "text": "Meta rolls out its Muse AI agent as a Windows app.",
-          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-          "source": "The Verge",
-          "published_at": "2026-12-15T18:46:25+00:00"
+          "id": "5d88a7249303c6ae526e",
+          "text": "Meta launches Muse in India, initially on iOS, following its removal of rival Instinct from WhatsApp.",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+          "source": "TechCrunch",
+          "published_at": "2026-12-16T03:42:00+00:00"
         },
         {
           "id": "598810c8c8c43b836389",
-          "text": "Claude adds custom widgets on iOS and Android, generated from a plain-language description.",
+          "text": "Claude adds custom widgets for iOS and Android, generated from a plain-language description.",
           "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
           "source": "TechCrunch",
           "published_at": "2026-12-15T12:24:20+00:00"
+        },
+        {
+          "id": "b4630c6f8c34f2dd4f3c",
+          "text": "Apple introduces Group Purchases, letting App Store developers offer group subscriptions.",
+          "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions",
+          "source": "TechCrunch",
+          "published_at": "2026-12-15T16:07:47+00:00"
         }
       ]
     },
     {
-      "name": "Markets",
+      "name": "Markets & Funding",
       "stories": [
         {
           "id": "a5ea156da0874e8bdd68",
-          "text": "US stocks fall as inflation and rate-hike concerns outweigh strong Oracle results.",
+          "text": "US stocks fell as inflation and rate-hike concerns outweighed strong Oracle results.",
           "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
           "source": "Bloomberg Markets",
           "published_at": "2026-12-15T12:43:59+00:00"
@@ -71,11 +78,11 @@
           "published_at": "2026-12-15T18:44:04+00:00"
         },
         {
-          "id": "fa48b27f52373923ddd3",
-          "text": "Absci shares tumble after its AI-designed hair-loss treatment produces mixed results in an early, small trial.",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-15/absci-plunges-after-ai-made-hair-loss-drug-disappoints-video",
-          "source": "Bloomberg Markets",
-          "published_at": "2026-12-15T19:52:58+00:00"
+          "id": "df36a00369765391b390",
+          "text": "AI safety company Goodfire raises $200 million at a $2.1 billion valuation.",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
+          "source": "TechCrunch",
+          "published_at": "2026-12-15T23:35:00+00:00"
         }
       ]
     },
@@ -91,7 +98,7 @@
         },
         {
           "id": "ab546075fe29a37cfcc9",
-          "text": "The New York Times strikes a multiyear Google deal covering AI training and article summaries across Google’s AI products.",
+          "text": "The New York Times signs a multiyear Google licensing deal covering AI training and summaries across Google’s AI products.",
           "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
           "source": "The Verge",
           "published_at": "2026-12-15T21:09:49+00:00"
@@ -101,6 +108,13 @@
     {
       "name": "Security",
       "stories": [
+        {
+          "id": "30311b347e62b076f39f",
+          "text": "Allstate says AI-driven cyberattacks caused its major technology outage; the insurer is still investigating the scope and impact.",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+          "source": "TechCrunch",
+          "published_at": "2026-12-15T23:48:41+00:00"
+        },
         {
           "id": "8e77cb9a926838a582b5",
           "text": "A new attack targets coding agents by modifying configuration files they read at the start of each session.",
@@ -114,18 +128,11 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
           "source": "The Verge",
           "published_at": "2026-12-15T19:00:00+00:00"
-        },
-        {
-          "id": "4cb2a5154e69ad066d50",
-          "text": "MetLife confirms a data breach following a November cyberattack.",
-          "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack",
-          "source": "TechCrunch",
-          "published_at": "2026-12-15T14:28:43+00:00"
         }
       ]
     },
     {
-      "name": "Infrastructure & Energy",
+      "name": "Infrastructure",
       "stories": [
         {
           "id": "3ab3767b19a24c0f5e04",
@@ -135,11 +142,11 @@
           "published_at": "2026-12-15T15:11:14+00:00"
         },
         {
-          "id": "db340446e2bfaed0ae16",
-          "text": "Shine Fusion raises more than $300 million for its alternative approach to fusion power.",
-          "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power",
-          "source": "TechCrunch",
-          "published_at": "2026-12-15T11:00:00+00:00"
+          "id": "b9e09e746230010f2793",
+          "text": "Deutsche Telekom uses OpenAI models and Codex to build real-time translation into phone calls, according to OpenAI.",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "source": "OpenAI",
+          "published_at": "2026-12-16T00:00:00+00:00"
         }
       ]
     },
@@ -168,57 +175,57 @@
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-15T18:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-16T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-15T18:00:00-05:00"
+      "count": 16,
+      "checked_at": "2026-12-16T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 6,
-      "checked_at": "2026-12-15T18:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-16T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
       "count": 10,
-      "checked_at": "2026-12-15T18:00:00-05:00"
+      "checked_at": "2026-12-16T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-15T18:00:00-05:00"
+      "count": 19,
+      "checked_at": "2026-12-16T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-15T18:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-16T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-15T18:00:00-05:00"
+      "count": 0,
+      "checked_at": "2026-12-16T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-15T18:00:00-05:00"
+      "checked_at": "2026-12-16T00:00:00-05:00"
     }
   ]
 }
