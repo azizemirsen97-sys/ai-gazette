@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-16",
-  "edition": "evening",
-  "generated_at": "2026-12-16T23:04:42.310790+00:00",
+  "date": "2026-12-17",
+  "edition": "morning",
+  "generated_at": "2026-12-17T14:02:44.081926+00:00",
   "coverage_start": "2026-12-16T00:00:00-05:00",
-  "coverage_end": "2026-12-16T18:00:00-05:00",
-  "next_refresh_at": "2026-12-17T09:00:00-05:00",
+  "coverage_end": "2026-12-17T00:00:00-05:00",
+  "next_refresh_at": "2026-12-17T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -17,11 +17,11 @@
       "name": "AI & products",
       "stories": [
         {
-          "id": "a34afa437a6d9b46b67b",
-          "text": "Meta begins a US beta rollout of Muse on its AI glasses, with personalized wake words and reminders.",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-          "source": "The Verge",
-          "published_at": "2026-12-16T18:30:00+00:00"
+          "id": "c414574a156a19413572",
+          "text": "Meta adds image and video generation to Muse, with sharing across its apps.",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+          "source": "TechCrunch",
+          "published_at": "2026-12-17T01:09:22+00:00"
         },
         {
           "id": "3ad34c68a8bfed70ba5d",
@@ -40,7 +40,7 @@
       ]
     },
     {
-      "name": "Policy",
+      "name": "Policy & safety",
       "stories": [
         {
           "id": "95a7378243a8b241e6c2",
@@ -57,11 +57,18 @@
           "published_at": "2026-12-16T21:10:09+00:00"
         },
         {
+          "id": "c123b6bcf7af034090d4",
+          "text": "Trump says Amazon and Microsoft can sign the White House AI accord.",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Technology",
+          "published_at": "2026-12-17T02:58:08.619Z"
+        },
+        {
           "id": "469971be11525637684f",
           "text": "Meta introduces US teen safety features, including reminders to take breaks, following its settlement with states.",
           "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
           "source": "NYT Technology",
-          "published_at": "2026-12-16T20:57:22+00:00"
+          "published_at": "2026-12-16T20:57:23+00:00"
         }
       ]
     },
@@ -83,6 +90,13 @@
           "published_at": "2026-12-16T19:06:40+00:00"
         },
         {
+          "id": "8555cecb6edccc1a147e",
+          "text": "Anthropic data-center partner TeraWulf sells $5 billion of debt at a 10.25% coupon; Anthropic will cover higher interest costs.",
+          "url": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-17T00:14:01+00:00"
+        },
+        {
           "id": "3d2d0e926f370e79e16b",
           "text": "WIRED reports internal concerns about Meta missing a 2026 computing-capacity target; Meta says it remains on track.",
           "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets",
@@ -92,7 +106,7 @@
       ]
     },
     {
-      "name": "Funding & markets",
+      "name": "Funding",
       "stories": [
         {
           "id": "6b09dccf4dd5616f43a8",
@@ -107,20 +121,6 @@
           "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b",
           "source": "TechCrunch",
           "published_at": "2026-12-16T19:13:34+00:00"
-        },
-        {
-          "id": "c7de3cfaf58948fc1a30",
-          "text": "A top Fed official warns that increasingly opaque financing of AI data centers threatens financial stability.",
-          "url": "https://www.ft.com/content/23ab4256-96d2-4321-b0ef-de661412e14e?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-16T21:01:39+00:00"
-        },
-        {
-          "id": "281015db0ec18911a4b6",
-          "text": "US chipmakers rally, reviving the AI trade despite concerns about further Federal Reserve rate hikes.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
-          "source": "Bloomberg Markets",
-          "published_at": "2026-12-16T22:13:27+00:00"
         }
       ]
     },
@@ -142,11 +142,11 @@
           "published_at": "2026-12-16T18:00:00+00:00"
         },
         {
-          "id": "2e44bfb9fb50e57f5a3a",
-          "text": "Woolworths says restoring online services after its cyberattack will take weeks, with product shortages continuing.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/woolworths-boss-says-weeks-needed-to-restore-online-services",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-16T20:59:39+00:00"
+          "id": "1d4bf704f89bfd59f4ed",
+          "text": "Woolworths says its hacked websites will remain down until next year as it recovers from a cyberattack.",
+          "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Technology",
+          "published_at": "2026-12-16T07:42:40+00:00"
         }
       ]
     },
@@ -175,100 +175,100 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 11,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "count": 10,
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
       "count": 20,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
       "count": 3,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
       "count": 5,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 18,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "count": 15,
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "count": 9,
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "count": 19,
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "count": 3,
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-16T18:00:00-05:00"
+      "checked_at": "2026-12-17T00:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-16T23:04:42.310790+00:00",
-      "reason": "Publisher page inaccessible; searches returned no verifiable articles for the coverage date."
+      "checked_at": "2026-12-17T14:02:44.081926+00:00",
+      "reason": "Direct Reuters coverage inaccessible; no verifiable direct article returned for the coverage date."
     }
   ]
 }
