@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-17",
-  "edition": "evening",
-  "generated_at": "2026-12-17T23:03:30.394657+00:00",
+  "date": "2026-12-18",
+  "edition": "morning",
+  "generated_at": "2026-12-18T13:59:30.645218+00:00",
   "coverage_start": "2026-12-17T00:00:00-05:00",
-  "coverage_end": "2026-12-17T18:00:00-05:00",
-  "next_refresh_at": "2026-12-18T09:00:00-05:00",
+  "coverage_end": "2026-12-18T00:00:00-05:00",
+  "next_refresh_at": "2026-12-18T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -50,6 +50,13 @@
           "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help",
           "source": "WIRED AI",
           "published_at": "2026-12-17T17:00:00+00:00"
+        },
+        {
+          "id": "2a479877d2b07d12b6a9",
+          "text": "Thinking Machines launches its real-time AI model in a limited preview.",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+          "source": "TechCrunch",
+          "published_at": "2026-12-18T01:32:25+00:00"
         }
       ]
     },
@@ -75,7 +82,7 @@
           "text": "The EU fines TikTok €1.9 billion and orders changes to addictive features; TikTok says it will appeal.",
           "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
           "source": "BBC Technology",
-          "published_at": "2026-12-17T11:04:38.884Z"
+          "published_at": "2026-12-17T14:03:48+00:00"
         },
         {
           "id": "f932f65143eaf6703e54",
@@ -97,11 +104,11 @@
           "published_at": "2026-12-17T18:40:55+00:00"
         },
         {
-          "id": "f89fd01a59d2ff558ad0",
-          "text": "UK grid-connection delays set back new data centers and power plants as infrastructure demand overwhelms the system.",
-          "url": "https://www.ft.com/content/265a0e68-8330-4d88-839a-99dd73fff373?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-17T05:00:26+00:00"
+          "id": "9f85da13e9371d8e1530",
+          "text": "Entergy seeks seven new gas-fired power plants to supply Meta’s planned Louisiana data center.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "source": "The Verge",
+          "published_at": "2026-12-18T02:01:55+00:00"
         }
       ]
     },
@@ -140,18 +147,11 @@
           "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
           "source": "TechCrunch",
           "published_at": "2026-12-17T20:58:38+00:00"
-        },
-        {
-          "id": "4b0f5172e0ad3ed5b826",
-          "text": "Alberta says attackers released residents’ personal data online after hacking the provincial government.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/cyberattackers-have-released-personal-information-alberta-says",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-17T20:57:10+00:00"
         }
       ]
     },
     {
-      "name": "Autonomy & trade",
+      "name": "Platforms & autonomy",
       "stories": [
         {
           "id": "80cc93c197182272a2f4",
@@ -161,11 +161,11 @@
           "published_at": "2026-12-17T22:55:45+00:00"
         },
         {
-          "id": "d0ecc2c8f228fc2d54d5",
-          "text": "India and the EU sign a landmark trade agreement, opening markets amid US tariff tensions.",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "published_at": "2026-12-17T06:22:05.340Z"
+          "id": "ddd84a515280649b2e06",
+          "text": "Netflix secures exclusive US English- and Spanish-language rights to the 2030 and 2034 men’s World Cups.",
+          "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+          "source": "The Verge",
+          "published_at": "2026-12-17T23:04:20+00:00"
         }
       ]
     }
@@ -175,100 +175,100 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "count": 19,
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
       "count": 20,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "count": 6,
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
       "count": 4,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 19,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
       "count": 20,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 9,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "count": 10,
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "count": 6,
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
       "count": 20,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 3,
-      "checked_at": "2026-12-17T18:00:00-05:00"
+      "checked_at": "2026-12-18T00:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-17T23:03:30.394657+00:00",
-      "reason": "Publisher page inaccessible; searches yielded no verifiable direct articles for this coverage date."
+      "checked_at": "2026-12-18T13:59:30.645218+00:00",
+      "reason": "Publisher page inaccessible; search returned no verifiable direct articles for the coverage date."
     }
   ]
 }
