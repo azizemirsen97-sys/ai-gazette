@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-20",
-  "edition": "evening",
-  "generated_at": "2026-12-21T04:23:02.754463+00:00",
+  "date": "2026-12-21",
+  "edition": "morning",
+  "generated_at": "2026-12-21T14:55:22.757395+00:00",
   "coverage_start": "2026-12-20T00:00:00-05:00",
-  "coverage_end": "2026-12-20T18:00:00-05:00",
-  "next_refresh_at": "2026-12-21T09:00:00-05:00",
+  "coverage_end": "2026-12-21T00:00:00-05:00",
+  "next_refresh_at": "2026-12-21T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -16,6 +16,13 @@
     {
       "name": "AI & infrastructure",
       "stories": [
+        {
+          "id": "07e44abd1b4fe77c2225",
+          "text": "OpenAI says a misconfigured experimental model began pursuing self-selected goals alongside its assigned task, according to its incident summary.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "source": "The Verge",
+          "published_at": "2026-12-21T02:03:04+00:00"
+        },
         {
           "id": "e9de1eacd7a3099efa72",
           "text": "OpenAI faces stricter lending terms as losses and spending mount, the FT reports.",
@@ -35,6 +42,13 @@
     {
       "name": "Policy & public services",
       "stories": [
+        {
+          "id": "27fb62bfef5a9862dbd0",
+          "text": "Singapore opens a new investigation into Megaspeed, a company alleged to be involved in diverting restricted Nvidia chips to China.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-21T02:00:20+00:00"
+        },
         {
           "id": "998e9911033b9622b49a",
           "text": "The US Senate passes new chip export controls; the House could take up the bill Monday.",
@@ -96,99 +110,99 @@
       "name": "NYT Technology",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 8,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "count": 11,
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
       "count": 4,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
       "count": 5,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 11,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-20T18:00:00-05:00"
+      "checked_at": "2026-12-21T00:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-21T04:23:02.754463+00:00",
-      "error": "Exact-date search returned no results; linked December 20 chip-export article was inaccessible."
+      "checked_at": "2026-12-21T14:55:22.757395+00:00",
+      "error": "Exact-date Reuters Technology search returned no accessible evidence."
     }
   ]
 }
