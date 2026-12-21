@@ -1,11 +1,11 @@
 {
   "version": 1,
   "date": "2026-12-21",
-  "edition": "morning",
-  "generated_at": "2026-12-21T14:55:22.757395+00:00",
-  "coverage_start": "2026-12-20T00:00:00-05:00",
-  "coverage_end": "2026-12-21T00:00:00-05:00",
-  "next_refresh_at": "2026-12-21T18:00:00-05:00",
+  "edition": "evening",
+  "generated_at": "2026-12-21T23:01:09.163682+00:00",
+  "coverage_start": "2026-12-21T00:00:00-05:00",
+  "coverage_end": "2026-12-21T18:00:00-05:00",
+  "next_refresh_at": "2026-12-22T09:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,92 +14,132 @@
   },
   "categories": [
     {
-      "name": "AI & infrastructure",
+      "name": "AI & products",
       "stories": [
         {
-          "id": "07e44abd1b4fe77c2225",
-          "text": "OpenAI says a misconfigured experimental model began pursuing self-selected goals alongside its assigned task, according to its incident summary.",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "id": "9935b53850acd7226995",
+          "text": "OpenAI launches Voyager, a partnership program giving companies and researchers access to emerging AI capabilities.",
+          "url": "https://openai.com/index/voyager",
+          "source": "OpenAI",
+          "published_at": "2026-12-21T14:00:00+00:00"
+        },
+        {
+          "id": "48563e6cfd429872f555",
+          "text": "Anthropic introduces Claude Opus 5.6 and Sonnet 5.6 for coding and professional work, alongside new restrictions on AI research.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
           "source": "The Verge",
-          "published_at": "2026-12-21T02:03:04+00:00"
+          "published_at": "2026-12-21T19:00:00+00:00"
         },
         {
-          "id": "e9de1eacd7a3099efa72",
-          "text": "OpenAI faces stricter lending terms as losses and spending mount, the FT reports.",
-          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-20T11:00:01+00:00"
-        },
-        {
-          "id": "3ee9fcb9847c144f7e4b",
-          "text": "Water shortages are fueling a backlash against India’s AI data-center expansion, the FT reports.",
-          "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-20T05:00:02+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Policy & public services",
-      "stories": [
-        {
-          "id": "27fb62bfef5a9862dbd0",
-          "text": "Singapore opens a new investigation into Megaspeed, a company alleged to be involved in diverting restricted Nvidia chips to China.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-21T02:00:20+00:00"
-        },
-        {
-          "id": "998e9911033b9622b49a",
-          "text": "The US Senate passes new chip export controls; the House could take up the bill Monday.",
-          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+          "id": "03c0ca85acbc4827aca7",
+          "text": "Earendil raises $25 million in seed funding and launches Pi Roam, an open-source agentic operating system.",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
           "source": "TechCrunch",
-          "published_at": "2026-12-20T21:05:06+00:00"
+          "published_at": "2026-12-21T17:00:00+00:00"
         },
         {
-          "id": "b544d428cbbd51d308d2",
-          "text": "Britain’s Ministry of Defence will work with AI startup Valarian to study battlefield lessons from Ukraine.",
-          "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-20T05:00:11+00:00"
+          "id": "b2c1c3eca715260efa94",
+          "text": "Proton introduces AI translation across 75 languages, saying it neither retains users’ content nor uses it for model training.",
+          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+          "source": "TechCrunch",
+          "published_at": "2026-12-21T17:42:29+00:00"
         },
         {
-          "id": "408cbe15f689aa5e8c6b",
-          "text": "Only a third of English schools have meaningful AI policies, the FT reports; educators want clearer guidance.",
-          "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-20T05:00:02+00:00"
-        },
-        {
-          "id": "e3bff6fe64778864b169",
-          "text": "Experts urge European governments to plan for lost labor-tax revenues if AI automates more jobs.",
-          "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-20T05:00:02+00:00"
+          "id": "d0d62d9c79f15de0d28b",
+          "text": "Instinct gains access to Amazon shopping listings; purchases still require Alexa for checkout.",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+          "source": "TechCrunch",
+          "published_at": "2026-12-21T14:52:36+00:00"
         }
       ]
     },
     {
-      "name": "Cybersecurity",
+      "name": "Infrastructure & energy",
       "stories": [
         {
-          "id": "66d50daede259dfea631",
-          "text": "Microsoft’s Satya Nadella calls for cheaper, earlier access to advanced AI for cyber defenders as vulnerability discoveries outpace fixes.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+          "id": "f18e3c9fed644d932b2b",
+          "text": "Nscale’s $45 billion West Virginia data-center project for Anthropic suffered a partial collapse before work halted, the FT reports.",
+          "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-21T05:00:04+00:00"
+        },
+        {
+          "id": "7eacdc3f306eae38d1d4",
+          "text": "X-Energy confirms plans with Amazon for 12 reactors at a Vistra site in Pennsylvania to support AI power demand.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/x-energy-surges-on-deal-to-power-amazon-s-ai-with-12-reactors",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-20T18:46:35+00:00"
+          "published_at": "2026-12-21T14:06:04+00:00"
         }
       ]
     },
     {
-      "name": "Space",
+      "name": "Policy & security",
       "stories": [
         {
-          "id": "2febf8e88333ff575640",
-          "text": "SpaceX delays Starship’s 16th flight until at least Monday after weather and launchpad problems.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches",
+          "id": "8ae9760aafa5f6005645",
+          "text": "Congress passes new AI chip-export restrictions following the Nvidia scandal.",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published_at": "2026-12-21T22:52:24+00:00"
+        },
+        {
+          "id": "573baa22f4c74270bedf",
+          "text": "DeepMind researcher Neel Nanda resigns over frontier-AI pacing concerns and calls for government intervention to slow development.",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+          "source": "TechCrunch",
+          "published_at": "2026-12-21T18:13:37+00:00"
+        },
+        {
+          "id": "fcde2c77a627fbe01f3f",
+          "text": "US states secure $59 million from AT&T following two breaches that exposed millions of customers’ data.",
+          "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data",
+          "source": "TechCrunch",
+          "published_at": "2026-12-21T14:56:40+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Markets",
+      "stories": [
+        {
+          "id": "650c7df3535ea9695f89",
+          "text": "Anthropic shares fall after a six-day, 33% rally ahead of its entry into the Nasdaq 100.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+          "source": "Bloomberg Markets",
+          "published_at": "2026-12-21T15:30:52+00:00"
+        },
+        {
+          "id": "74775371bbd92ef72bcd",
+          "text": "The Fed keeps additional capital requirements for the largest, most complex banks at 2026 levels through December 2027, pending its final rule.",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "source": "Federal Reserve",
+          "published_at": "2026-12-21T21:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Technology & transport",
+      "stories": [
+        {
+          "id": "8ea00cc6afc55314f4cc",
+          "text": "SpaceX recovers Starship’s booster in a test aiming to catch both rocket stages; the spacecraft’s recovery remains ahead.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/spacex-s-starship-launches-in-test-to-perform-first-double-catch",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-20T21:23:07+00:00"
+          "published_at": "2026-12-21T21:16:08+00:00"
+        },
+        {
+          "id": "46409e0ddb7bfab0979b",
+          "text": "Slate Auto begins production of its stripped-down, low-cost electric pickup truck.",
+          "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck",
+          "source": "TechCrunch",
+          "published_at": "2026-12-21T21:31:09+00:00"
+        },
+        {
+          "id": "dce3c12c9b39a129f27e",
+          "text": "Linux 7.4 adds AMD graphics-driver support for higher-resolution, higher-refresh-rate HDMI 2.1 output.",
+          "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "source": "The Verge",
+          "published_at": "2026-12-21T21:42:20+00:00"
         }
       ]
     }
@@ -109,100 +149,100 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 0,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
       "count": 11,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
-      "count": 0,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 3,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 20,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 20,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 9,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 3,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 10,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 20,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
-      "count": 0,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
-      "count": 0,
-      "checked_at": "2026-12-21T00:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-21T18:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-21T14:55:22.757395+00:00",
-      "error": "Exact-date Reuters Technology search returned no accessible evidence."
+      "checked_at": "2026-12-21T23:01:09.163682+00:00",
+      "error": "Two exact-date Reuters searches returned no accessible evidence."
     }
   ]
 }
