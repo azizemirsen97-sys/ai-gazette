@@ -1,11 +1,11 @@
 {
   "version": 1,
   "date": "2026-12-20",
-  "edition": "morning",
-  "generated_at": "2026-12-20T17:12:00.031788+00:00",
-  "coverage_start": "2026-12-19T00:00:00-05:00",
-  "coverage_end": "2026-12-20T00:00:00-05:00",
-  "next_refresh_at": "2026-12-20T18:00:00-05:00",
+  "edition": "evening",
+  "generated_at": "2026-12-21T04:23:02.754463+00:00",
+  "coverage_start": "2026-12-20T00:00:00-05:00",
+  "coverage_end": "2026-12-20T18:00:00-05:00",
+  "next_refresh_at": "2026-12-21T09:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,78 +14,78 @@
   },
   "categories": [
     {
-      "name": "AI & work",
+      "name": "AI & infrastructure",
       "stories": [
         {
-          "id": "0a7cb7050698551fd426",
-          "text": "Anthropic’s planned restrictions on pretraining research with its next Opus model draw criticism over competition and scientific freedom.",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-          "source": "TechCrunch",
-          "published_at": "2026-12-19T20:05:57+00:00"
-        },
-        {
-          "id": "15aeddd0058e5bf3b34a",
-          "text": "Recruitment data show developers skilled at using AI agents command higher salaries, the FT reports.",
-          "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da?syn-25a6b1a6=1",
+          "id": "e9de1eacd7a3099efa72",
+          "text": "OpenAI faces stricter lending terms as losses and spending mount, the FT reports.",
+          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
           "source": "FT Technology",
-          "published_at": "2026-12-19T05:00:13+00:00"
+          "published_at": "2026-12-20T11:00:01+00:00"
+        },
+        {
+          "id": "3ee9fcb9847c144f7e4b",
+          "text": "Water shortages are fueling a backlash against India’s AI data-center expansion, the FT reports.",
+          "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-20T05:00:02+00:00"
         }
       ]
     },
     {
-      "name": "Security & privacy",
+      "name": "Policy & public services",
       "stories": [
         {
-          "id": "5f55cc88db82c054016c",
-          "text": "Australia’s Home Affairs department reports a cyberattack amid the country’s widening wave of hacks.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-19T23:47:27+00:00"
-        },
-        {
-          "id": "7d29e0d96432db8308d7",
-          "text": "Multiple countries open investigations into exposed border-control travel data; affected travelers have not been notified, WIRED reports.",
-          "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout",
-          "source": "WIRED AI",
-          "published_at": "2026-12-19T13:00:00+00:00"
-        },
-        {
-          "id": "57ffba713f3e6addcba9",
-          "text": "Hackers claim they stole confidential documents from Italian corporate law firm Chiomenti.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/hackers-claim-data-theft-from-italian-law-firm-chiomenti",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-19T13:55:16+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Technology & policy",
-      "stories": [
-        {
-          "id": "1597f496f4566aad9d49",
-          "text": "Hochul moves to veto New York’s statewide surveillance-pricing ban, leaving the separate NYC measure able to proceed.",
-          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban",
+          "id": "998e9911033b9622b49a",
+          "text": "The US Senate passes new chip export controls; the House could take up the bill Monday.",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
           "source": "TechCrunch",
-          "published_at": "2026-12-19T21:26:42+00:00"
+          "published_at": "2026-12-20T21:05:06+00:00"
         },
         {
-          "id": "d33c5a1448ac877035e5",
-          "text": "Rtings finds references to its tests in several TV makers’ firmware, raising questions about benchmark manipulation.",
-          "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-          "source": "The Verge",
-          "published_at": "2026-12-19T14:00:00+00:00"
+          "id": "b544d428cbbd51d308d2",
+          "text": "Britain’s Ministry of Defence will work with AI startup Valarian to study battlefield lessons from Ukraine.",
+          "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-20T05:00:11+00:00"
+        },
+        {
+          "id": "408cbe15f689aa5e8c6b",
+          "text": "Only a third of English schools have meaningful AI policies, the FT reports; educators want clearer guidance.",
+          "url": "https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-20T05:00:02+00:00"
+        },
+        {
+          "id": "e3bff6fe64778864b169",
+          "text": "Experts urge European governments to plan for lost labor-tax revenues if AI automates more jobs.",
+          "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-20T05:00:02+00:00"
         }
       ]
     },
     {
-      "name": "Markets",
+      "name": "Cybersecurity",
       "stories": [
         {
-          "id": "206f42e87bc7ade23858",
-          "text": "Hong Kong’s IPO boom loses momentum with 600 deals waiting, amid a weaker AI trade and tighter regulatory scrutiny.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-          "source": "Bloomberg Markets",
-          "published_at": "2026-12-20T01:00:00+00:00"
+          "id": "66d50daede259dfea631",
+          "text": "Microsoft’s Satya Nadella calls for cheaper, earlier access to advanced AI for cyber defenders as vulnerability discoveries outpace fixes.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-20T18:46:35+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Space",
+      "stories": [
+        {
+          "id": "2febf8e88333ff575640",
+          "text": "SpaceX delays Starship’s 16th flight until at least Monday after weather and launchpad problems.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/spacex-delays-starship-flight-due-to-weather-launchpad-glitches",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-20T21:23:07+00:00"
         }
       ]
     }
@@ -96,99 +96,99 @@
       "name": "NYT Technology",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 11,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "count": 8,
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 8,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "count": 11,
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-20T00:00:00-05:00"
+      "checked_at": "2026-12-20T18:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-20T17:12:00.031788+00:00",
-      "reason": "No verifiable direct Reuters articles found for the coverage date."
+      "checked_at": "2026-12-21T04:23:02.754463+00:00",
+      "error": "Exact-date search returned no results; linked December 20 chip-export article was inaccessible."
     }
   ]
 }
