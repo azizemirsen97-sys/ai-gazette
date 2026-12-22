@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-21",
-  "edition": "evening",
-  "generated_at": "2026-12-21T23:01:09.163682+00:00",
+  "date": "2026-12-22",
+  "edition": "morning",
+  "generated_at": "2026-12-22T15:40:37.808494+00:00",
   "coverage_start": "2026-12-21T00:00:00-05:00",
-  "coverage_end": "2026-12-21T18:00:00-05:00",
-  "next_refresh_at": "2026-12-22T09:00:00-05:00",
+  "coverage_end": "2026-12-22T00:00:00-05:00",
+  "next_refresh_at": "2026-12-22T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -50,6 +50,13 @@
           "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
           "source": "TechCrunch",
           "published_at": "2026-12-21T14:52:36+00:00"
+        },
+        {
+          "id": "f0d10c2831494cc6f6ac",
+          "text": "OpenAI announces a Toronto office and local hiring as it expands in Canada.",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "source": "OpenAI",
+          "published_at": "2026-12-22T00:00:00+00:00"
         }
       ]
     },
@@ -95,6 +102,13 @@
           "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data",
           "source": "TechCrunch",
           "published_at": "2026-12-21T14:56:40+00:00"
+        },
+        {
+          "id": "23b6d67c74e2bcae57d5",
+          "text": "US lawmakers pass a bill to ban prediction-market wagers on death and war.",
+          "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Technology",
+          "published_at": "2026-12-22T02:55:57+00:00"
         }
       ]
     },
@@ -114,6 +128,13 @@
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
           "source": "Federal Reserve",
           "published_at": "2026-12-21T21:00:00+00:00"
+        },
+        {
+          "id": "88e3f710349bfd5bf9ca",
+          "text": "IPPR warns AI could leave a £110 billion gap in UK public finances and calls for tax-system reform.",
+          "url": "https://www.ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-22T00:01:02+00:00"
         }
       ]
     },
@@ -150,99 +171,99 @@
       "name": "NYT Technology",
       "status": "ok",
       "count": 5,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 11,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "count": 15,
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
       "count": 5,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
       "count": 3,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 9,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "count": 10,
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "count": 16,
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "count": 6,
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-21T18:00:00-05:00"
+      "checked_at": "2026-12-22T00:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-21T23:01:09.163682+00:00",
-      "error": "Two exact-date Reuters searches returned no accessible evidence."
+      "checked_at": "2026-12-22T15:40:37.808494+00:00",
+      "error": "Exact-date search returned no accessible Reuters evidence."
     }
   ]
 }
