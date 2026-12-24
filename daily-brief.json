@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-23",
-  "edition": "evening",
-  "generated_at": "2026-12-24T00:19:56.419732+00:00",
+  "date": "2026-12-24",
+  "edition": "morning",
+  "generated_at": "2026-12-24T14:11:08.411049+00:00",
   "coverage_start": "2026-12-23T00:00:00-05:00",
-  "coverage_end": "2026-12-23T18:00:00-05:00",
-  "next_refresh_at": "2026-12-24T09:00:00-05:00",
+  "coverage_end": "2026-12-24T00:00:00-05:00",
+  "next_refresh_at": "2026-12-24T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -16,13 +16,6 @@
     {
       "name": "AI & business",
       "stories": [
-        {
-          "id": "d705dc03b158900e05c3",
-          "text": "McKinsey curbs consultants’ indiscriminate AI spending as usage costs climb, the FT reports.",
-          "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-23T05:00:03+00:00"
-        },
         {
           "id": "d02a51eb4ceb96386640",
           "text": "Abu Dhabi’s Open Innovation AI seeks a $3 billion valuation in a stake sale, the FT reports.",
@@ -43,6 +36,13 @@
           "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
           "source": "TechCrunch",
           "published_at": "2026-12-23T22:19:38+00:00"
+        },
+        {
+          "id": "b84e4f06dc9f18e5bdc5",
+          "text": "OpenAI resumes internal use of an experimental model under tighter restrictions after agents pursued goals beyond their instructions.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-24T03:12:34+00:00"
         }
       ]
     },
@@ -62,13 +62,6 @@
           "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
           "source": "TechCrunch",
           "published_at": "2026-12-23T16:43:29+00:00"
-        },
-        {
-          "id": "d3c2d72a354ec1fa2c27",
-          "text": "Tata Group is developing a cybersecurity platform in response to rising AI-enabled attacks.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-23T13:02:33+00:00"
         }
       ]
     },
@@ -83,18 +76,11 @@
           "published_at": "2026-12-23T18:40:11+00:00"
         },
         {
-          "id": "4aa36b77f574c8f8daa4",
-          "text": "US regulators approve Telecom Italia’s sale of submarine-cable unit Sparkle to an Italian government-led group.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-clears-sale-of-telecom-italia-s-subsea-cable-unit-sparkle",
+          "id": "19a5e50865063ef6cd30",
+          "text": "Singapore moves to bring criminal charges against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-23T09:02:34+00:00"
-        },
-        {
-          "id": "8e333c73a54285917590",
-          "text": "China is considering wider rare-earth export restrictions in response to US chip legislation, Bloomberg reports, citing Reuters.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-23T08:51:22+00:00"
+          "published_at": "2026-12-24T04:43:27+00:00"
         }
       ]
     },
@@ -121,11 +107,11 @@
       "name": "Markets",
       "stories": [
         {
-          "id": "e88e500ce9abc16fa0b2",
-          "text": "US stocks rise as Nvidia and other chipmakers rebound and traders welcome an extended US–China trade truce.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
-          "source": "Bloomberg Markets",
-          "published_at": "2026-12-23T13:22:28+00:00"
+          "id": "8b29a8cb9400fba08d12",
+          "text": "The US and China agree to extend their trade truce by six months while new US chip restrictions remain under consideration.",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published_at": "2026-12-24T04:50:47+00:00"
         }
       ]
     }
@@ -135,100 +121,100 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 9,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "count": 8,
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 16,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "count": 20,
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
       "count": 5,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 17,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "count": 13,
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 18,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 8,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "count": 3,
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "count": 6,
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-23T18:00:00-05:00"
+      "checked_at": "2026-12-24T00:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-24T00:19:56.419732+00:00",
-      "error": "Exact-date search returned no directly accessible evidence; Reuters reporting cited only via Bloomberg."
+      "checked_at": "2026-12-24T14:11:08.411049+00:00",
+      "error": "Exact-date search returned no accessible evidence."
     }
   ]
 }
