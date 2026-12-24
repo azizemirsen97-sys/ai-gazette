@@ -1,11 +1,11 @@
 {
   "version": 1,
   "date": "2026-12-23",
-  "edition": "morning",
-  "generated_at": "2026-12-23T13:58:24.256401+00:00",
-  "coverage_start": "2026-12-22T00:00:00-05:00",
-  "coverage_end": "2026-12-23T00:00:00-05:00",
-  "next_refresh_at": "2026-12-23T18:00:00-05:00",
+  "edition": "evening",
+  "generated_at": "2026-12-24T00:19:56.419732+00:00",
+  "coverage_start": "2026-12-23T00:00:00-05:00",
+  "coverage_end": "2026-12-23T18:00:00-05:00",
+  "next_refresh_at": "2026-12-24T09:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,101 +14,106 @@
   },
   "categories": [
     {
-      "name": "AI & products",
+      "name": "AI & business",
       "stories": [
         {
-          "id": "485b3725f878d0a2ea3e",
-          "text": "OpenAI updates ChatGPT for Financial Services with company screening, expanded financial data and improved search.",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "source": "OpenAI",
-          "published_at": "2026-12-22T19:00:00+00:00"
-        },
-        {
-          "id": "fe5c30f30227b2e6a0ee",
-          "text": "Cognition brings Devin to iPhone and iPad for delegating coding tasks, reviewing pull requests and merging code.",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
-          "source": "TechCrunch",
-          "published_at": "2026-12-22T16:41:50+00:00"
-        },
-        {
-          "id": "11826d9ac96e8abea6f5",
-          "text": "METR researchers find Anthropic’s internal controls insufficient to detect rogue AI agents, the FT reports.",
-          "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+          "id": "d705dc03b158900e05c3",
+          "text": "McKinsey curbs consultants’ indiscriminate AI spending as usage costs climb, the FT reports.",
+          "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
           "source": "FT Technology",
-          "published_at": "2026-12-22T19:00:15+00:00"
+          "published_at": "2026-12-23T05:00:03+00:00"
+        },
+        {
+          "id": "d02a51eb4ceb96386640",
+          "text": "Abu Dhabi’s Open Innovation AI seeks a $3 billion valuation in a stake sale, the FT reports.",
+          "url": "https://www.ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-23T05:00:12+00:00"
+        },
+        {
+          "id": "49ae701907c75112ea1d",
+          "text": "SK Hynix plans a $10 billion commitment to a new AI and semiconductor investment fund.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/sk-hynix-to-commit-10-billion-to-ai-semiconductor-fund",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-23T22:57:34+00:00"
+        },
+        {
+          "id": "d725068dc77236aefb9d",
+          "text": "Sam Altman proposes a new federal agency for AI safety, saying it requires federal-government attention.",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+          "source": "TechCrunch",
+          "published_at": "2026-12-23T22:19:38+00:00"
         }
       ]
     },
     {
-      "name": "Deals & infrastructure",
+      "name": "Cybersecurity",
       "stories": [
         {
-          "id": "bd0f2453aeafc58ce7d7",
-          "text": "SAP targets French planning-software startup Pigment in a proposed acquisition, the FT reports.",
-          "url": "https://www.ft.com/content/5c462534-0ad9-49cf-95c3-39d7362f2186?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-22T11:26:30+00:00"
+          "id": "d3cd5d84a6bbe43a66c5",
+          "text": "Palo Alto Networks plans to acquire Terra Security to help companies patch flaws before AI attackers exploit them.",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+          "source": "TechCrunch",
+          "published_at": "2026-12-23T18:12:10+00:00"
         },
         {
-          "id": "4c5cee538721ac0f051c",
-          "text": "PJM’s power auction falls short of its supply target, raising concerns about meeting growing AI data-center demand.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-pjm-s-power-auction-falls-short-of-target",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-22T21:02:46+00:00"
+          "id": "208aef7a332faa93d62d",
+          "text": "Cloudflare reports a 3,000% increase in cyberattack response calls in December as AI-assisted hacking accelerates.",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+          "source": "TechCrunch",
+          "published_at": "2026-12-23T16:43:29+00:00"
         },
         {
-          "id": "f3388c1f91b4948211a3",
-          "text": "The DOJ launches an in-depth antitrust review of DoorDash’s $17 billion Instacart deal.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/doordash-gets-doj-request-for-more-information-on-instacart-deal",
+          "id": "d3c2d72a354ec1fa2c27",
+          "text": "Tata Group is developing a cybersecurity platform in response to rising AI-enabled attacks.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/tata-building-cyber-defense-platform-as-ai-threats-increase",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-22T15:21:27+00:00"
-        },
-        {
-          "id": "e32a601f771224bf9595",
-          "text": "The watchdog for the largest US power grid calls for a halt to new data-center connections amid tightening electricity supply.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-22T23:41:20+00:00"
+          "published_at": "2026-12-23T13:02:33+00:00"
         }
       ]
     },
     {
-      "name": "Policy & privacy",
+      "name": "Policy & infrastructure",
       "stories": [
         {
-          "id": "8ae9760aafa5f6005645",
-          "text": "China and the EU criticize US AI-chip export restrictions; Beijing warns of countermeasures.",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "published_at": "2026-12-22T14:38:28+00:00"
-        },
-        {
-          "id": "55d207cb0ca7c29d6109",
-          "text": "An Indian nonprofit asks regulators to block Muse on WhatsApp unless rival AI assistants are allowed.",
-          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
-          "source": "TechCrunch",
-          "published_at": "2026-12-22T13:33:18+00:00"
-        },
-        {
-          "id": "b3ec849ea60b66db5588",
-          "text": "Grammarly parent Superhuman agrees to a $3 million–$3.5 million settlement over its AI Expert Review feature’s unauthorized use of experts’ names.",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-          "source": "The Verge",
-          "published_at": "2026-12-22T22:54:35+00:00"
-        },
-        {
-          "id": "9b75cb551113b924f204",
-          "text": "HMRC receives a reprimand over a data breach affecting 8.5 million people, the FT reports.",
-          "url": "https://www.ft.com/content/4e1eb392-f647-40f2-bf91-380910eba245?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-22T09:37:08+00:00"
-        },
-        {
-          "id": "e2a72993fe77521a7254",
-          "text": "Australia suspends several government online services, including corporate-regulator and Treasury services, to reduce cyber risk.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/australian-securities-investments-commission-halts-online-services-corporate-cyber-risk",
+          "id": "586e544ce770a0e2bcbe",
+          "text": "SpaceX acknowledges deliberately throttling Starlink in Ukraine late this year, drawing scrutiny over its wartime role.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/spacex-offers-more-details-on-ukraine-starlink-controversy",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-23T01:24:10+00:00"
+          "published_at": "2026-12-23T18:40:11+00:00"
+        },
+        {
+          "id": "4aa36b77f574c8f8daa4",
+          "text": "US regulators approve Telecom Italia’s sale of submarine-cable unit Sparkle to an Italian government-led group.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-clears-sale-of-telecom-italia-s-subsea-cable-unit-sparkle",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-23T09:02:34+00:00"
+        },
+        {
+          "id": "8e333c73a54285917590",
+          "text": "China is considering wider rare-earth export restrictions in response to US chip legislation, Bloomberg reports, citing Reuters.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-23T08:51:22+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Autonomy",
+      "stories": [
+        {
+          "id": "2f709147717782677902",
+          "text": "Tesla delivers its first Cybercab to a private customer, despite an ongoing federal investigation into whether it meets safety standards.",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+          "source": "TechCrunch",
+          "published_at": "2026-12-23T19:27:01+00:00"
+        },
+        {
+          "id": "5d1b26b5d52d8c2eaaeb",
+          "text": "Lucid ships its first commercial-ready robotaxis to California under its Uber and Nuro partnership.",
+          "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber",
+          "source": "TechCrunch",
+          "published_at": "2026-12-23T14:24:32+00:00"
         }
       ]
     },
@@ -116,37 +121,11 @@
       "name": "Markets",
       "stories": [
         {
-          "id": "e081f35dfa154622f227",
-          "text": "S&P cuts Nvidia’s credit rating by one notch following management scandals and alleged failures to prevent chip smuggling.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
+          "id": "e88e500ce9abc16fa0b2",
+          "text": "US stocks rise as Nvidia and other chipmakers rebound and traders welcome an extended US–China trade truce.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
           "source": "Bloomberg Markets",
-          "published_at": "2026-12-22T17:29:40+00:00"
-        },
-        {
-          "id": "bbc9ade1ac442fd20b7a",
-          "text": "The Nasdaq 100 breaks a four-day rally as chip-export restrictions drive semiconductor stocks lower.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-          "source": "Bloomberg Markets",
-          "published_at": "2026-12-22T09:39:35+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Space & autonomy",
-      "stories": [
-        {
-          "id": "645ebc2d17a2df6ed252",
-          "text": "SpaceX recovers both Starship stages in the same mission for the first time, landing the spacecraft after Monday’s booster recovery.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/spacex-recovers-entire-starship-rocket-after-test-for-first-time",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-22T19:49:40+00:00"
-        },
-        {
-          "id": "7bba4c2ac99c554e81f2",
-          "text": "Uber and WeRide expand their autonomous-vehicle partnership to London, with vehicles expected in the coming weeks.",
-          "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london",
-          "source": "TechCrunch",
-          "published_at": "2026-12-22T17:21:13+00:00"
+          "published_at": "2026-12-23T13:22:28+00:00"
         }
       ]
     }
@@ -156,100 +135,100 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "count": 9,
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "count": 16,
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "count": 3,
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "count": 17,
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "count": 18,
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 13,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "count": 8,
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
       "count": 5,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "count": 10,
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 9,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "count": 10,
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-23T00:00:00-05:00"
+      "checked_at": "2026-12-23T18:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-23T13:58:24.256401+00:00",
-      "error": "Exact-date search returned no accessible evidence."
+      "checked_at": "2026-12-24T00:19:56.419732+00:00",
+      "error": "Exact-date search returned no directly accessible evidence; Reuters reporting cited only via Bloomberg."
     }
   ]
 }
