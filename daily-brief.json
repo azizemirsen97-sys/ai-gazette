@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-24",
-  "edition": "evening",
-  "generated_at": "2026-12-25T06:45:47.193365+00:00",
+  "date": "2026-12-25",
+  "edition": "morning",
+  "generated_at": "2026-12-25T16:19:27.233177+00:00",
   "coverage_start": "2026-12-24T00:00:00-05:00",
-  "coverage_end": "2026-12-24T18:00:00-05:00",
-  "next_refresh_at": "2026-12-25T09:00:00-05:00",
+  "coverage_end": "2026-12-25T00:00:00-05:00",
+  "next_refresh_at": "2026-12-25T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -69,6 +69,13 @@
           "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
           "source": "FT Technology",
           "published_at": "2026-12-24T22:09:34+00:00"
+        },
+        {
+          "id": "eea1e54f4043b8126e3c",
+          "text": "China’s Communist Party newspaper argues tougher US chip restrictions will spur domestic innovation and alienate American allies.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-25T03:35:34+00:00"
         }
       ]
     },
@@ -116,99 +123,99 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 8,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 12,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "count": 14,
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 11,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "count": 3,
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 18,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "count": 10,
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 11,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "count": 9,
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "count": 6,
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-24T18:00:00-05:00"
+      "checked_at": "2026-12-25T00:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-25T06:45:47.193365+00:00",
+      "checked_at": "2026-12-25T16:19:27.233177+00:00",
       "error": "Exact-date search returned no accessible evidence."
     }
   ]
