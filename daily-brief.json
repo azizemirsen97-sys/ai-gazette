@@ -1,11 +1,11 @@
 {
   "version": 1,
   "date": "2026-12-25",
-  "edition": "morning",
-  "generated_at": "2026-12-25T16:19:27.233177+00:00",
-  "coverage_start": "2026-12-24T00:00:00-05:00",
-  "coverage_end": "2026-12-25T00:00:00-05:00",
-  "next_refresh_at": "2026-12-25T18:00:00-05:00",
+  "edition": "evening",
+  "generated_at": "2026-12-25T23:15:44.200803+00:00",
+  "coverage_start": "2026-12-25T00:00:00-05:00",
+  "coverage_end": "2026-12-25T18:00:00-05:00",
+  "next_refresh_at": "2026-12-26T09:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,106 +14,52 @@
   },
   "categories": [
     {
-      "name": "AI & products",
+      "name": "AI & commerce",
       "stories": [
         {
-          "id": "3a72219d3dbc15acd3c9",
-          "text": "Rabbit releases OS3 for the R1, pitching the software overhaul as an agentic operating system and a fresh start for the device.",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-          "source": "The Verge",
-          "published_at": "2026-12-24T18:00:00+00:00"
+          "id": "8cd4363b30e2c49f0232",
+          "text": "Amazon is discussing AI-shopping integrations with Meta and OpenAI alongside its Instinct partnership, the FT reports.",
+          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-25T11:00:08+00:00"
         },
         {
-          "id": "a185b8617d7474100070",
-          "text": "Things adds support for ChatGPT and Claude, letting users create tasks, organize projects and manage schedules through AI assistants.",
-          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-          "source": "TechCrunch",
-          "published_at": "2026-12-24T15:00:00+00:00"
-        },
-        {
-          "id": "f125a5f2b791524ff6d8",
-          "text": "Renesas partners with Japanese startup Atom to develop chips for humanoid robots.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-24T05:24:28+00:00"
+          "id": "1db3696b3182c594dfdf",
+          "text": "Banks face an intensifying wave of AI-assisted attacks as tools make hacking accessible to more criminals, the FT reports.",
+          "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-25T05:00:18+00:00"
         }
       ]
     },
     {
-      "name": "Policy & privacy",
+      "name": "Chips & trade",
       "stories": [
-        {
-          "id": "84c5b73bb2c61ed69949",
-          "text": "A Dutch court orders Meta to halt smart-glasses sales over privacy concerns about filming people unnoticed.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-24T12:47:51+00:00"
-        },
-        {
-          "id": "84741cb529567be332b5",
-          "text": "The FCC retroactively bans previously approved products from nine companies it identifies as DJI white-label entities.",
-          "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-          "source": "The Verge",
-          "published_at": "2026-12-24T11:27:03+00:00"
-        },
-        {
-          "id": "62bc3d8a33c84b0dd29e",
-          "text": "Roblox agrees to pay $75 million to settle Texas’s child-safety lawsuit and implement new protections.",
-          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
-          "source": "TechCrunch",
-          "published_at": "2026-12-24T15:40:17+00:00"
-        },
         {
           "id": "8e3ed82948043874e5bd",
-          "text": "Trump says he will not veto new AI-chip export restrictions on China, despite warning they will cause problems.",
+          "text": "China’s commerce ministry warns of major supply-chain disruptions after Trump’s decision to sign new US chip-export curbs.",
           "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
           "source": "FT Technology",
-          "published_at": "2026-12-24T22:09:34+00:00"
-        },
-        {
-          "id": "eea1e54f4043b8126e3c",
-          "text": "China’s Communist Party newspaper argues tougher US chip restrictions will spur domestic innovation and alienate American allies.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-says-us-chip-curbs-will-backfire-spurring-breakthroughs",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-25T03:35:34+00:00"
+          "published_at": "2026-12-25T18:18:55+00:00"
         }
       ]
     },
     {
-      "name": "AI oversight",
+      "name": "Markets",
       "stories": [
         {
-          "id": "0df2c47d846af37dc13f",
-          "text": "OpenAI says an employee gave experimental agents unauthorized internet access and disabled alerts to other staff.",
-          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-          "source": "NYT Technology",
-          "published_at": "2026-12-24T19:09:46+00:00"
-        },
-        {
-          "id": "82d3a79dd2bc06d71683",
-          "text": "Court filings quote Meta employees acknowledging that AI answers could divert traffic from the publishers supplying training material.",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-          "source": "The Verge",
-          "published_at": "2026-12-24T13:08:03+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Markets & energy",
-      "stories": [
-        {
-          "id": "2c3ae221e9905cc44ca1",
-          "text": "US stocks finish higher on Christmas Eve; the S&P 500 records its first back-to-back weekly gains since early September.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-24T14:20:34+00:00"
-        },
-        {
-          "id": "f7a3bdca6184282ebc6b",
-          "text": "An Ares infrastructure fund agrees to buy US renewable-energy asset owner XPLR Infrastructure for about $1 billion.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
+          "id": "cb994fe262fa6d19d040",
+          "text": "China’s central bank warns of bond-market risks after a rally pushes yields to a record low.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
           "source": "Bloomberg Markets",
-          "published_at": "2026-12-24T13:04:22+00:00"
+          "published_at": "2026-12-25T11:06:16+00:00"
+        },
+        {
+          "id": "21ab86c08295ece43a3b",
+          "text": "Chinese stocks erase gains made since authorities’ surprise support pledge last month, reflecting disappointment with policy follow-through.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+          "source": "Bloomberg Markets",
+          "published_at": "2026-12-25T05:08:12+00:00"
         }
       ]
     }
@@ -123,99 +69,99 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 14,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "count": 0,
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "count": 13,
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 9,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 6,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-25T00:00:00-05:00"
+      "checked_at": "2026-12-25T18:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-25T16:19:27.233177+00:00",
+      "checked_at": "2026-12-25T23:15:44.200803+00:00",
       "error": "Exact-date search returned no accessible evidence."
     }
   ]
