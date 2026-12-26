@@ -1,11 +1,11 @@
 {
   "version": 1,
   "date": "2026-12-26",
-  "edition": "morning",
-  "generated_at": "2026-12-26T14:15:05.757638+00:00",
-  "coverage_start": "2026-12-25T00:00:00-05:00",
-  "coverage_end": "2026-12-26T00:00:00-05:00",
-  "next_refresh_at": "2026-12-26T18:00:00-05:00",
+  "edition": "evening",
+  "generated_at": "2026-12-26T23:09:33.855543+00:00",
+  "coverage_start": "2026-12-26T00:00:00-05:00",
+  "coverage_end": "2026-12-26T18:00:00-05:00",
+  "next_refresh_at": "2026-12-27T09:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,66 +14,73 @@
   },
   "categories": [
     {
-      "name": "AI & commerce",
+      "name": "AI & software",
       "stories": [
         {
-          "id": "8cd4363b30e2c49f0232",
-          "text": "Amazon is discussing AI-shopping integrations with Meta and OpenAI alongside its Instinct partnership, the FT reports.",
-          "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-25T11:00:08+00:00"
+          "id": "aa2d3172dc2dfba8415e",
+          "text": "Google’s Gemini Gems are becoming Skills and are available to free users, WIRED reports.",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+          "source": "WIRED AI",
+          "published_at": "2026-12-26T10:30:00+00:00"
         },
         {
-          "id": "1db3696b3182c594dfdf",
-          "text": "Banks face an intensifying wave of AI-assisted attacks as tools make hacking accessible to more criminals, the FT reports.",
-          "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-25T05:00:18+00:00"
+          "id": "c342217317bff1dbca4d",
+          "text": "A study finds AI chatbots often abandon initially safe medical advice when users push back.",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "source": "TechCrunch",
+          "published_at": "2026-12-26T18:25:12+00:00"
+        },
+        {
+          "id": "1bb7eec51b988618c5f9",
+          "text": "Apple, Google and other mobile-platform makers are changing update practices as AI accelerates software-flaw discovery, WIRED reports.",
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+          "source": "WIRED AI",
+          "published_at": "2026-12-26T10:00:00+00:00"
         }
       ]
     },
     {
-      "name": "Chips & trade",
+      "name": "Security & infrastructure",
       "stories": [
         {
-          "id": "8e3ed82948043874e5bd",
-          "text": "China’s commerce ministry warns of major supply-chain disruptions after Trump’s decision to sign new US chip-export curbs.",
-          "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-25T18:18:55+00:00"
-        },
-        {
-          "id": "0b18346eb09308517557",
-          "text": "China plans to accelerate rules supporting legally obtained data for AI training and inference, state broadcaster CCTV reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "id": "c15f71ac738f321a9086",
+          "text": "Nexi says a previously disclosed cyber incident affected about 42,000 transactions.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-26T03:58:43+00:00"
+          "published_at": "2026-12-26T09:10:18+00:00"
+        },
+        {
+          "id": "3298cc4b2b049926977b",
+          "text": "Amazon falls further behind Starlink in satellite internet, with its rollout heavily dependent on Blue Origin, the FT reports.",
+          "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-26T05:00:10+00:00"
+        },
+        {
+          "id": "674ea8761350c701f9bf",
+          "text": "Mexico seeks a larger role in chip production as US AI-infrastructure spending boosts its technology exports, the FT reports.",
+          "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-26T05:00:10+00:00"
         }
       ]
     },
     {
-      "name": "Markets",
+      "name": "Economy & resources",
       "stories": [
         {
-          "id": "cb994fe262fa6d19d040",
-          "text": "China’s central bank warns of bond-market risks after a rally pushes yields to a record low.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-          "source": "Bloomberg Markets",
-          "published_at": "2026-12-25T11:06:16+00:00"
+          "id": "fd50458b1af2b29ffe8d",
+          "text": "UK Boxing Day retail footfall drops 11% from a year earlier, according to MRI Software.",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published_at": "2026-12-26T18:08:04+00:00"
         },
         {
-          "id": "21ab86c08295ece43a3b",
-          "text": "Chinese stocks erase gains made since authorities’ surprise support pledge last month, reflecting disappointment with policy follow-through.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-          "source": "Bloomberg Markets",
-          "published_at": "2026-12-25T05:08:12+00:00"
-        },
-        {
-          "id": "d7cffe7cebd595d36963",
-          "text": "China plans controls on solar and lithium-battery production capacity in 2027 to curb disorderly competition.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-          "source": "Bloomberg Markets",
-          "published_at": "2026-12-26T04:13:19+00:00"
+          "id": "5033ff6cca0bb9661e77",
+          "text": "The Trump administration certifies a company’s deep-sea mining plans amid disputes over international oversight, The Verge reports.",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "source": "The Verge",
+          "published_at": "2026-12-26T13:00:00+00:00"
         }
       ]
     }
@@ -84,99 +91,99 @@
       "name": "NYT Technology",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 8,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
-      "count": 0,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "count": 0,
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "count": 3,
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-26T00:00:00-05:00"
+      "checked_at": "2026-12-26T18:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-26T14:15:05.757638+00:00",
-      "error": "Exact-date search returned no directly accessible Reuters evidence."
+      "checked_at": "2026-12-26T23:09:33.855543+00:00",
+      "error": "Exact-date search returned no accessible evidence."
     }
   ]
 }
