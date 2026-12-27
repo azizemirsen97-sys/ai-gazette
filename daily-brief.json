@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-26",
-  "edition": "evening",
-  "generated_at": "2026-12-26T23:09:33.855543+00:00",
+  "date": "2026-12-27",
+  "edition": "morning",
+  "generated_at": "2026-12-27T14:08:43.941545+00:00",
   "coverage_start": "2026-12-26T00:00:00-05:00",
-  "coverage_end": "2026-12-26T18:00:00-05:00",
-  "next_refresh_at": "2026-12-27T09:00:00-05:00",
+  "coverage_end": "2026-12-27T00:00:00-05:00",
+  "next_refresh_at": "2026-12-27T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -36,6 +36,13 @@
           "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
           "source": "WIRED AI",
           "published_at": "2026-12-26T10:00:00+00:00"
+        },
+        {
+          "id": "a6516f93cee02e3d3306",
+          "text": "SK Hynix begins mass production of HBM4E ahead of schedule as competition to supply AI-accelerator memory intensifies.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-27T02:16:55+00:00"
         }
       ]
     },
@@ -62,6 +69,13 @@
           "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
           "source": "FT Technology",
           "published_at": "2026-12-26T05:00:10+00:00"
+        },
+        {
+          "id": "5889197192ad884a52bc",
+          "text": "Yonsei University reports a breach exposing national IDs, bank-account numbers and military-service records, and asks Seoul police to investigate.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-27T03:32:46+00:00"
         }
       ]
     },
@@ -91,98 +105,98 @@
       "name": "NYT Technology",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
       "count": 3,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
       "count": 4,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
       "count": 7,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-26T18:00:00-05:00"
+      "checked_at": "2026-12-27T00:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-26T23:09:33.855543+00:00",
+      "checked_at": "2026-12-27T14:08:43.941545+00:00",
       "error": "Exact-date search returned no accessible evidence."
     }
   ]
