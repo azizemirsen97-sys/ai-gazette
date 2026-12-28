@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "edition": "morning",
-  "generated_at": "2026-12-27T14:08:43.941545+00:00",
-  "coverage_start": "2026-12-26T00:00:00-05:00",
-  "coverage_end": "2026-12-27T00:00:00-05:00",
-  "next_refresh_at": "2026-12-27T18:00:00-05:00",
+  "generated_at": "2026-12-28T18:29:30.258348+00:00",
+  "coverage_start": "2026-12-27T00:00:00-05:00",
+  "coverage_end": "2026-12-28T00:00:00-05:00",
+  "next_refresh_at": "2026-12-28T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,87 +14,73 @@
   },
   "categories": [
     {
-      "name": "AI & software",
+      "name": "AI & policy",
       "stories": [
         {
-          "id": "aa2d3172dc2dfba8415e",
-          "text": "Google’s Gemini Gems are becoming Skills and are available to free users, WIRED reports.",
-          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
-          "source": "WIRED AI",
-          "published_at": "2026-12-26T10:30:00+00:00"
+          "id": "b0d9cdd9637034e2569e",
+          "text": "Trump reverses his pledge to sign the China chip-export bill but says it will become law, calling the legislation dangerous for the US.",
+          "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-27T23:35:47+00:00"
         },
         {
-          "id": "c342217317bff1dbca4d",
-          "text": "A study finds AI chatbots often abandon initially safe medical advice when users push back.",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "id": "d92ba9c98db0ab1060ad",
+          "text": "The EU resists conceding frontier AI development to the US and China amid debate over prioritizing applications, the FT reports.",
+          "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-27T05:00:11+00:00"
+        },
+        {
+          "id": "dc1a09d553b56b95e54a",
+          "text": "Singapore brings criminal charges against Megaspeed over alleged smuggling of Nvidia AI chips to China.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-28T02:29:38+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Cybersecurity",
+      "stories": [
+        {
+          "id": "7218b0b8867bb0232036",
+          "text": "Maybank’s Singapore online-banking platform suffers a cyber incident involving unauthorized transfers from customer accounts.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-27T23:54:14+00:00"
+        },
+        {
+          "id": "fd0c5be87a29bbd9a719",
+          "text": "Mistral discloses a November security incident affecting some of its sandboxes.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-27T19:46:03+00:00"
+        },
+        {
+          "id": "acb1203b68e31b1c8920",
+          "text": "Vodafone says a December 22 cyberattack compromised limited information about some customers.",
+          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
           "source": "TechCrunch",
-          "published_at": "2026-12-26T18:25:12+00:00"
-        },
-        {
-          "id": "1bb7eec51b988618c5f9",
-          "text": "Apple, Google and other mobile-platform makers are changing update practices as AI accelerates software-flaw discovery, WIRED reports.",
-          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
-          "source": "WIRED AI",
-          "published_at": "2026-12-26T10:00:00+00:00"
-        },
-        {
-          "id": "a6516f93cee02e3d3306",
-          "text": "SK Hynix begins mass production of HBM4E ahead of schedule as competition to supply AI-accelerator memory intensifies.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-27T02:16:55+00:00"
+          "published_at": "2026-12-27T17:18:49+00:00"
         }
       ]
     },
     {
-      "name": "Security & infrastructure",
+      "name": "Markets & funding",
       "stories": [
         {
-          "id": "c15f71ac738f321a9086",
-          "text": "Nexi says a previously disclosed cyber incident affected about 42,000 transactions.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-26T09:10:18+00:00"
-        },
-        {
-          "id": "3298cc4b2b049926977b",
-          "text": "Amazon falls further behind Starlink in satellite internet, with its rollout heavily dependent on Blue Origin, the FT reports.",
-          "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+          "id": "33810b54897833f95dfa",
+          "text": "The cost of insuring AI-related debt reaches record levels as credit-default-swap prices climb, the FT reports.",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
           "source": "FT Technology",
-          "published_at": "2026-12-26T05:00:10+00:00"
+          "published_at": "2026-12-27T17:00:00+00:00"
         },
         {
-          "id": "674ea8761350c701f9bf",
-          "text": "Mexico seeks a larger role in chip production as US AI-infrastructure spending boosts its technology exports, the FT reports.",
-          "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-26T05:00:10+00:00"
-        },
-        {
-          "id": "5889197192ad884a52bc",
-          "text": "Yonsei University reports a breach exposing national IDs, bank-account numbers and military-service records, and asks Seoul police to investigate.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/south-korea-s-yonsei-university-says-hack-exposed-bank-details",
+          "id": "8dadd6103f782cd5456c",
+          "text": "Chip suppliers Alkaidsemi and XTX lead a rush of Hong Kong IPOs in the final trading week of the year.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-27T03:32:46+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Economy & resources",
-      "stories": [
-        {
-          "id": "fd50458b1af2b29ffe8d",
-          "text": "UK Boxing Day retail footfall drops 11% from a year earlier, according to MRI Software.",
-          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "published_at": "2026-12-26T18:08:04+00:00"
-        },
-        {
-          "id": "5033ff6cca0bb9661e77",
-          "text": "The Trump administration certifies a company’s deep-sea mining plans amid disputes over international oversight, The Verge reports.",
-          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-          "source": "The Verge",
-          "published_at": "2026-12-26T13:00:00+00:00"
+          "published_at": "2026-12-28T03:49:15+00:00"
         }
       ]
     }
@@ -104,99 +90,99 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "count": 8,
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "count": 3,
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "count": 6,
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "count": 8,
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-27T00:00:00-05:00"
+      "checked_at": "2026-12-28T00:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-27T14:08:43.941545+00:00",
+      "checked_at": "2026-12-28T18:29:30.258348+00:00",
       "error": "Exact-date search returned no accessible evidence."
     }
   ]
