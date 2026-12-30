@@ -1,11 +1,11 @@
 {
   "version": 1,
   "date": "2026-12-30",
-  "edition": "morning",
-  "generated_at": "2026-12-30T14:01:08.125783+00:00",
-  "coverage_start": "2026-12-29T00:00:00-05:00",
-  "coverage_end": "2026-12-30T00:00:00-05:00",
-  "next_refresh_at": "2026-12-30T18:00:00-05:00",
+  "edition": "evening",
+  "generated_at": "2026-12-30T23:02:39.408696+00:00",
+  "coverage_start": "2026-12-30T00:00:00-05:00",
+  "coverage_end": "2026-12-30T18:00:00-05:00",
+  "next_refresh_at": "2026-12-31T09:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,92 +14,92 @@
   },
   "categories": [
     {
-      "name": "AI & oversight",
+      "name": "AI & Products",
       "stories": [
         {
-          "id": "b12265371d08153a2809",
-          "text": "Leaders of OpenAI, Anthropic, Google, Meta and SpaceX will testify at a February 9 congressional hearing on AI safety.",
-          "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-29T18:15:47+00:00"
-        },
-        {
-          "id": "0a329164816af74fc291",
-          "text": "Anthropic disables a hidden Claude fraud-detection test after accusations that it acted as spyware.",
-          "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-29T17:50:04+00:00"
-        },
-        {
-          "id": "ea9f0f3aee2a34afd6d4",
-          "text": "Meta AI chief Alexandr Wang apologizes for remarks disparaging human intelligence at a private founders’ event.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
+          "id": "e8ecafc36891b0f5e8f7",
+          "text": "Musk says SpaceX’s Anthropic access has been restored after a dispute over its use of Anthropic’s models.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-30T04:29:50+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Security & privacy",
-      "stories": [
-        {
-          "id": "1ed4e051c94c65c349b1",
-          "text": "The FBI investigates the theft of code for Google’s Gemini 4 Carbon model, the FT reports.",
-          "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-29T19:11:29+00:00"
+          "published_at": "2026-12-30T15:58:50+00:00"
         },
         {
-          "id": "140e1475319b454b1b76",
-          "text": "A wave of Singapore cyberattacks compromises millions of personal records, exposing weaknesses across its digital economy.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-30T04:29:15+00:00"
-        },
-        {
-          "id": "410813efb31a7a331ce8",
-          "text": "Sony may have used PlayStation account data to train AI for months before notifying users, The Verge reports.",
-          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "id": "883136570bdb24c819a5",
+          "text": "Google will remove Camera Coach from Pixel 10 and Pixel 11 phones on January 31.",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
           "source": "The Verge",
-          "published_at": "2026-12-29T13:57:14+00:00"
+          "published_at": "2026-12-30T11:00:48+00:00"
+        },
+        {
+          "id": "3e0ba51efd2336627463",
+          "text": "The OpenAI Foundation reaches $1 billion in grant commitments ahead of target; a third of the pledged money has been disbursed.",
+          "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-30T05:00:13+00:00"
         }
       ]
     },
     {
-      "name": "Chips & markets",
+      "name": "Platforms & Security",
       "stories": [
         {
-          "id": "1a2aa6e018471c2ef277",
-          "text": "Huawei reports record annual sales of 1 trillion yuan and pledges investment to address AI-era supply bottlenecks.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-30T04:03:05+00:00"
+          "id": "ba7e50009db05936b359",
+          "text": "Snapchat agrees to a 90-minute daily limit for teens, nighttime restrictions and feed controls in a $350 million child-safety settlement.",
+          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "source": "The Verge",
+          "published_at": "2026-12-30T15:23:46+00:00"
         },
         {
-          "id": "77fae3a1c921048a844f",
-          "text": "South Korean regulators block Naver’s proposed takeover of the country’s largest cryptocurrency exchange.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
+          "id": "e2552343ca4c20afb7e3",
+          "text": "Italian officials report cyberattacks rose more than tenfold over the past three months versus last year, warning of risks to critical industries.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-30T03:00:00+00:00"
+          "published_at": "2026-12-30T15:26:46+00:00"
         },
         {
-          "id": "55726af8c4cbc982b17a",
-          "text": "Two Chinese chip suppliers rise more than 100% in their Hong Kong trading debuts.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+          "id": "9874074626a02d37f992",
+          "text": "France’s prime minister warns of an unprecedented wave of cyberattacks enabled by AI.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-30T13:41:34+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Chips & Investment",
+      "stories": [
+        {
+          "id": "b15ed5262554c12727a5",
+          "text": "SK Hynix plans to spend about $7 billion on ASML lithography equipment to expand chip production.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-30T08:21:41+00:00"
+        },
+        {
+          "id": "66520abaf0674e267464",
+          "text": "FT reports five tech giants’ combined capital spending is expected to reach $1.2 trillion in 2027, exceeding the rest of the S&P 500 combined.",
+          "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-30T05:00:13+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Markets",
+      "stories": [
+        {
+          "id": "60379ebd2adaafe3d3d1",
+          "text": "Fed minutes show all officials supported December’s rate hike, with almost all expecting further increases under their baseline outlooks.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
           "source": "Bloomberg Markets",
-          "published_at": "2026-12-30T03:41:36+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Robotics",
-      "stories": [
+          "published_at": "2026-12-30T20:42:12+00:00"
+        },
         {
-          "id": "05ae997afa8534001ef9",
-          "text": "XPeng’s CEO predicts its humanoid-robot business could generate more profit than its car business within three to four years.",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-          "source": "TechCrunch",
-          "published_at": "2026-12-29T20:15:00+00:00"
+          "id": "66e5d1c74f393940dff2",
+          "text": "US stocks fall for a third session: the S&P 500 closes down 0.8% and Nasdaq 100 loses 0.7%, led lower by technology shares.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
+          "source": "Bloomberg Markets",
+          "published_at": "2026-12-30T21:20:50+00:00"
         }
       ]
     }
@@ -109,108 +109,106 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 6,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 8,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 12,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 14,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 3,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 11,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 18,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 20,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 6,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 10,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 9,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 10,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-30T00:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-30T18:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-30T14:01:08.125783+00:00",
-      "error": "Exact-date search returned no accessible evidence."
+      "error": "Exact-date search returned no accessible December 30 articles."
     },
     {
       "id": "mts",
       "name": "Monitoring the Situation",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-30T14:01:08.125783+00:00",
-      "error": "Situations index checked; story pages inaccessible and episode archive did not expose dated episodes. No independently timestamped original reporting included."
+      "error": "Situations and episodes checked, including chapter 1704. Direct story and chapter pages inaccessible; archive exposed no dated episodes. No independently timestamped original reporting included."
     }
   ]
 }
