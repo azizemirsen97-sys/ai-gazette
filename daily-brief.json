@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "edition": "morning",
-  "generated_at": "2026-12-28T18:29:30.258348+00:00",
-  "coverage_start": "2026-12-27T00:00:00-05:00",
-  "coverage_end": "2026-12-28T00:00:00-05:00",
-  "next_refresh_at": "2026-12-28T18:00:00-05:00",
+  "generated_at": "2026-12-30T14:01:08.125783+00:00",
+  "coverage_start": "2026-12-29T00:00:00-05:00",
+  "coverage_end": "2026-12-30T00:00:00-05:00",
+  "next_refresh_at": "2026-12-30T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,73 +14,92 @@
   },
   "categories": [
     {
-      "name": "AI & policy",
+      "name": "AI & oversight",
       "stories": [
         {
-          "id": "b0d9cdd9637034e2569e",
-          "text": "Trump reverses his pledge to sign the China chip-export bill but says it will become law, calling the legislation dangerous for the US.",
-          "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+          "id": "b12265371d08153a2809",
+          "text": "Leaders of OpenAI, Anthropic, Google, Meta and SpaceX will testify at a February 9 congressional hearing on AI safety.",
+          "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
           "source": "FT Technology",
-          "published_at": "2026-12-27T23:35:47+00:00"
+          "published_at": "2026-12-29T18:15:47+00:00"
         },
         {
-          "id": "d92ba9c98db0ab1060ad",
-          "text": "The EU resists conceding frontier AI development to the US and China amid debate over prioritizing applications, the FT reports.",
-          "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+          "id": "0a329164816af74fc291",
+          "text": "Anthropic disables a hidden Claude fraud-detection test after accusations that it acted as spyware.",
+          "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
           "source": "FT Technology",
-          "published_at": "2026-12-27T05:00:11+00:00"
+          "published_at": "2026-12-29T17:50:04+00:00"
         },
         {
-          "id": "dc1a09d553b56b95e54a",
-          "text": "Singapore brings criminal charges against Megaspeed over alleged smuggling of Nvidia AI chips to China.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+          "id": "ea9f0f3aee2a34afd6d4",
+          "text": "Meta AI chief Alexandr Wang apologizes for remarks disparaging human intelligence at a private founders’ event.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-28T02:29:38+00:00"
+          "published_at": "2026-12-30T04:29:50+00:00"
         }
       ]
     },
     {
-      "name": "Cybersecurity",
+      "name": "Security & privacy",
       "stories": [
         {
-          "id": "7218b0b8867bb0232036",
-          "text": "Maybank’s Singapore online-banking platform suffers a cyber incident involving unauthorized transfers from customer accounts.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/maybank-singapore-cyberattack-triggers-unauthorized-transfers",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-27T23:54:14+00:00"
+          "id": "1ed4e051c94c65c349b1",
+          "text": "The FBI investigates the theft of code for Google’s Gemini 4 Carbon model, the FT reports.",
+          "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-29T19:11:29+00:00"
         },
         {
-          "id": "fd0c5be87a29bbd9a719",
-          "text": "Mistral discloses a November security incident affecting some of its sandboxes.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+          "id": "140e1475319b454b1b76",
+          "text": "A wave of Singapore cyberattacks compromises millions of personal records, exposing weaknesses across its digital economy.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-27T19:46:03+00:00"
+          "published_at": "2026-12-30T04:29:15+00:00"
         },
         {
-          "id": "acb1203b68e31b1c8920",
-          "text": "Vodafone says a December 22 cyberattack compromised limited information about some customers.",
-          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+          "id": "410813efb31a7a331ce8",
+          "text": "Sony may have used PlayStation account data to train AI for months before notifying users, The Verge reports.",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "source": "The Verge",
+          "published_at": "2026-12-29T13:57:14+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Chips & markets",
+      "stories": [
+        {
+          "id": "1a2aa6e018471c2ef277",
+          "text": "Huawei reports record annual sales of 1 trillion yuan and pledges investment to address AI-era supply bottlenecks.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/huawei-touts-sales-record-and-massive-ai-chip-demand",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-30T04:03:05+00:00"
+        },
+        {
+          "id": "77fae3a1c921048a844f",
+          "text": "South Korean regulators block Naver’s proposed takeover of the country’s largest cryptocurrency exchange.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-blocks-naver-s-takeover-of-top-crypto-exchange",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-30T03:00:00+00:00"
+        },
+        {
+          "id": "55726af8c4cbc982b17a",
+          "text": "Two Chinese chip suppliers rise more than 100% in their Hong Kong trading debuts.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+          "source": "Bloomberg Markets",
+          "published_at": "2026-12-30T03:41:36+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Robotics",
+      "stories": [
+        {
+          "id": "05ae997afa8534001ef9",
+          "text": "XPeng’s CEO predicts its humanoid-robot business could generate more profit than its car business within three to four years.",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
           "source": "TechCrunch",
-          "published_at": "2026-12-27T17:18:49+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Markets & funding",
-      "stories": [
-        {
-          "id": "33810b54897833f95dfa",
-          "text": "The cost of insuring AI-related debt reaches record levels as credit-default-swap prices climb, the FT reports.",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-          "source": "FT Technology",
-          "published_at": "2026-12-27T17:00:00+00:00"
-        },
-        {
-          "id": "8dadd6103f782cd5456c",
-          "text": "Chip suppliers Alkaidsemi and XTX lead a rush of Hong Kong IPOs in the final trading week of the year.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-28T03:49:15+00:00"
+          "published_at": "2026-12-29T20:15:00+00:00"
         }
       ]
     }
@@ -90,100 +109,108 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "count": 6,
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 8,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "count": 12,
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
-      "count": 0,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "count": 11,
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 6,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 8,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "count": 9,
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
-      "count": 0,
-      "checked_at": "2026-12-28T00:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-30T00:00:00-05:00"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2026-12-28T18:29:30.258348+00:00",
+      "checked_at": "2026-12-30T14:01:08.125783+00:00",
       "error": "Exact-date search returned no accessible evidence."
+    },
+    {
+      "id": "mts",
+      "name": "Monitoring the Situation",
+      "status": "unavailable",
+      "count": 0,
+      "checked_at": "2026-12-30T14:01:08.125783+00:00",
+      "error": "Situations index checked; story pages inaccessible and episode archive did not expose dated episodes. No independently timestamped original reporting included."
     }
   ]
 }
