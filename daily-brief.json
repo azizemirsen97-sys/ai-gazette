@@ -1,11 +1,11 @@
 {
   "version": 1,
   "date": "2026-12-31",
-  "edition": "morning",
-  "generated_at": "2026-12-31T14:02:53.238022+00:00",
-  "coverage_start": "2026-12-30T00:00:00-05:00",
-  "coverage_end": "2026-12-31T00:00:00-05:00",
-  "next_refresh_at": "2026-12-31T18:00:00-05:00",
+  "edition": "evening",
+  "generated_at": "2026-12-31T23:00:12.398134+00:00",
+  "coverage_start": "2026-12-31T00:00:00-05:00",
+  "coverage_end": "2026-12-31T18:00:00-05:00",
+  "next_refresh_at": "2027-01-01T09:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,47 +14,35 @@
   },
   "categories": [
     {
-      "name": "AI & Products",
+      "name": "AI & Infrastructure",
       "stories": [
         {
-          "id": "e8ecafc36891b0f5e8f7",
-          "text": "Musk says SpaceX’s Anthropic access has been restored after a dispute over its use of Anthropic’s models.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+          "id": "be499be7730597c0d346",
+          "text": "Xcel Energy signed a 20-year power deal for a data center that will require about $8 billion in capital investment. The customer remains unnamed.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-30T15:58:50+00:00"
+          "published_at": "2026-12-31T13:49:48+00:00"
         },
         {
-          "id": "883136570bdb24c819a5",
-          "text": "Google will remove Camera Coach from Pixel 10 and Pixel 11 phones on January 31.",
-          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-          "source": "The Verge",
-          "published_at": "2026-12-30T11:00:48+00:00"
-        },
-        {
-          "id": "3e0ba51efd2336627463",
-          "text": "The OpenAI Foundation reaches $1 billion in grant commitments ahead of target; a third of the pledged money has been disbursed.",
-          "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
+          "id": "c2af76a298be7ff43e75",
+          "text": "Groq asked a court to dismiss a lawsuit over its $20 billion Nvidia licensing deal, arguing that traditional merger rules do not apply.",
+          "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
           "source": "FT Technology",
-          "published_at": "2026-12-30T05:00:13+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Platforms",
-      "stories": [
-        {
-          "id": "515b1c40dc84acdd8b9c",
-          "text": "A federal judge rejected Google, Meta and TikTok’s bid to block California’s social media restrictions, clearing the way for the law to take effect Friday.",
-          "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
-          "source": "NYT Technology",
-          "published_at": "2026-12-31T00:21:07+00:00"
+          "published_at": "2026-12-31T17:32:38+00:00"
         },
         {
-          "id": "ba7e50009db05936b359",
-          "text": "Snapchat agrees to a 90-minute daily limit for teens, nighttime restrictions and feed controls as part of a child-safety settlement.",
-          "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-          "source": "The Verge",
-          "published_at": "2026-12-30T15:23:46+00:00"
+          "id": "3960c76f48efe8c4fad1",
+          "text": "Data center developers are offering households cash and hiring residents to advocate for projects in their communities.",
+          "url": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2026-12-31T05:00:19+00:00"
+        },
+        {
+          "id": "6ef3c02f3386b01bab79",
+          "text": "Meta is putting Muse, its consumer AI agent, at the center of its strategy for how people interact online.",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-31T12:02:01+00:00"
         }
       ]
     },
@@ -62,44 +50,37 @@
       "name": "Security",
       "stories": [
         {
-          "id": "b63a3c9be1b483e76f2d",
-          "text": "Singapore authorities say an attacker exploited authentication flaws in Maybank’s online banking system to transfer money from customer accounts.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/maybank-singapore-hacker-exploited-online-authentication-flaws",
+          "id": "455aa10eb07661dc20d9",
+          "text": "Virginia became the fifth US state this month to declare an emergency after cyberattacks hit its social services and wildlife agencies.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-30T23:15:09+00:00"
+          "published_at": "2026-12-31T21:43:25+00:00"
         },
         {
-          "id": "e2552343ca4c20afb7e3",
-          "text": "Italian officials report cyberattacks rose more than tenfold over the past three months versus last year, warning of risks to critical industries.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election",
+          "id": "bf2188cb28dc2ee504ed",
+          "text": "Singapore’s health minister said attackers used AI to accelerate attacks on the healthcare sector and warned that personal data could leak.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
           "source": "Bloomberg Tech",
-          "published_at": "2026-12-30T15:26:46+00:00"
-        },
-        {
-          "id": "9874074626a02d37f992",
-          "text": "France’s prime minister warns of an unprecedented wave of cyberattacks enabled by AI.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/french-premier-says-unprecedented-cyberattack-surge-hits-country",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-30T13:41:34+00:00"
+          "published_at": "2026-12-31T05:45:39+00:00"
         }
       ]
     },
     {
-      "name": "Chips & Investment",
+      "name": "Technology & Trade",
       "stories": [
         {
-          "id": "b15ed5262554c12727a5",
-          "text": "SK Hynix plans to spend about $7 billion on ASML lithography equipment to expand chip production.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-30T08:21:41+00:00"
+          "id": "d67f178c42aef0d961f6",
+          "text": "Trump signed legislation banning Chinese cars from the US market over national security and employment concerns.",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Technology",
+          "published_at": "2026-12-31T07:20:23+00:00"
         },
         {
-          "id": "66520abaf0674e267464",
-          "text": "FT reports five tech giants’ combined capital spending is expected to reach $1.2 trillion in 2027, exceeding the rest of the S&P 500 combined.",
-          "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+          "id": "2410c2760f55e157d78e",
+          "text": "Chinese smartphone brands are losing ground in Europe as rising memory prices squeeze makers of low-cost phones.",
+          "url": "https://www.ft.com/content/13b6b0ec-b710-4040-9116-434d3a7fc440",
           "source": "FT Technology",
-          "published_at": "2026-12-30T05:00:13+00:00"
+          "published_at": "2026-12-31T05:00:17+00:00"
         }
       ]
     },
@@ -107,25 +88,18 @@
       "name": "Markets",
       "stories": [
         {
-          "id": "f7853a7c698ad70cbee4",
-          "text": "Bloomberg expects the benchmark US Treasury yield to finish the year above 5% for the first time since 2001.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+          "id": "a2b5888cb376879d9d8e",
+          "text": "The S&P 500 fell 0.9% on the final trading day, ending a fourth straight month of losses but gaining 6.1% for the year.",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
           "source": "Bloomberg Markets",
-          "published_at": "2026-12-31T00:23:28+00:00"
+          "published_at": "2026-12-31T21:42:53+00:00"
         },
         {
-          "id": "60379ebd2adaafe3d3d1",
-          "text": "Fed minutes show all officials supported December’s rate hike, with almost all expecting further increases under their baseline outlooks.",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
+          "id": "318085abf6f8071a63d2",
+          "text": "The dollar reached its highest level since March 2025 as rising oil prices fueled inflation concerns.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
           "source": "Bloomberg Markets",
-          "published_at": "2026-12-30T20:42:12+00:00"
-        },
-        {
-          "id": "66e5d1c74f393940dff2",
-          "text": "US stocks fall for a third session: the S&P 500 closes down 0.8% and Nasdaq 100 loses 0.7%, led lower by technology shares.",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
-          "source": "Bloomberg Markets",
-          "published_at": "2026-12-30T21:20:50+00:00"
+          "published_at": "2026-12-31T18:54:30+00:00"
         }
       ]
     }
@@ -136,105 +110,105 @@
       "name": "NYT Technology",
       "status": "ok",
       "count": 5,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 19,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "count": 12,
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "count": 2,
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
       "count": 14,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "count": 15,
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
       "count": 8,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "count": 3,
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "count": 6,
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 8,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-31T00:00:00-05:00"
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-31T00:00:00-05:00"
-    },
-    {
-      "id": "reuters-tech",
-      "name": "Reuters Technology",
-      "status": "unavailable",
-      "count": 0,
-      "error": "Exact-date search returned no accessible December 30 articles."
+      "checked_at": "2026-12-31T18:00:00-05:00"
     },
     {
       "id": "mts",
       "name": "Monitoring the Situation",
       "status": "unavailable",
       "count": 0,
-      "error": "Situations and episodes checked, including chapters 1704 and 1705. Direct story and chapter pages inaccessible; latest listed show was December 18. No independently timestamped original reporting included."
+      "error": "Situations checked. Post pages and chapters 1704 and 1705 inaccessible. Latest show listed December 18."
+    },
+    {
+      "id": "reuters-tech",
+      "name": "Reuters Technology",
+      "status": "unavailable",
+      "count": 0,
+      "error": "No verifiable December 31 articles returned by search."
     }
   ]
 }
