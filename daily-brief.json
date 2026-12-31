@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-30",
-  "edition": "evening",
-  "generated_at": "2026-12-30T23:02:39.408696+00:00",
+  "date": "2026-12-31",
+  "edition": "morning",
+  "generated_at": "2026-12-31T14:02:53.238022+00:00",
   "coverage_start": "2026-12-30T00:00:00-05:00",
-  "coverage_end": "2026-12-30T18:00:00-05:00",
-  "next_refresh_at": "2026-12-31T09:00:00-05:00",
+  "coverage_end": "2026-12-31T00:00:00-05:00",
+  "next_refresh_at": "2026-12-31T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -40,14 +40,33 @@
       ]
     },
     {
-      "name": "Platforms & Security",
+      "name": "Platforms",
       "stories": [
         {
+          "id": "515b1c40dc84acdd8b9c",
+          "text": "A federal judge rejected Google, Meta and TikTok’s bid to block California’s social media restrictions, clearing the way for the law to take effect Friday.",
+          "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+          "source": "NYT Technology",
+          "published_at": "2026-12-31T00:21:07+00:00"
+        },
+        {
           "id": "ba7e50009db05936b359",
-          "text": "Snapchat agrees to a 90-minute daily limit for teens, nighttime restrictions and feed controls in a $350 million child-safety settlement.",
+          "text": "Snapchat agrees to a 90-minute daily limit for teens, nighttime restrictions and feed controls as part of a child-safety settlement.",
           "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
           "source": "The Verge",
           "published_at": "2026-12-30T15:23:46+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Security",
+      "stories": [
+        {
+          "id": "b63a3c9be1b483e76f2d",
+          "text": "Singapore authorities say an attacker exploited authentication flaws in Maybank’s online banking system to transfer money from customer accounts.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/maybank-singapore-hacker-exploited-online-authentication-flaws",
+          "source": "Bloomberg Tech",
+          "published_at": "2026-12-30T23:15:09+00:00"
         },
         {
           "id": "e2552343ca4c20afb7e3",
@@ -88,6 +107,13 @@
       "name": "Markets",
       "stories": [
         {
+          "id": "f7853a7c698ad70cbee4",
+          "text": "Bloomberg expects the benchmark US Treasury yield to finish the year above 5% for the first time since 2001.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+          "source": "Bloomberg Markets",
+          "published_at": "2026-12-31T00:23:28+00:00"
+        },
+        {
           "id": "60379ebd2adaafe3d3d1",
           "text": "Fed minutes show all officials supported December’s rate hike, with almost all expecting further increases under their baseline outlooks.",
           "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
@@ -109,92 +135,92 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 8,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "count": 5,
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 14,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "count": 19,
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
       "count": 1,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "ok",
       "count": 3,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 18,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "count": 14,
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 20,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "count": 4,
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 6,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "count": 8,
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
       "count": 4,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "count": 7,
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "count": 8,
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2026-12-30T18:00:00-05:00"
+      "count": 1,
+      "checked_at": "2026-12-31T00:00:00-05:00"
     },
     {
       "id": "reuters-tech",
@@ -208,7 +234,7 @@
       "name": "Monitoring the Situation",
       "status": "unavailable",
       "count": 0,
-      "error": "Situations and episodes checked, including chapter 1704. Direct story and chapter pages inaccessible; archive exposed no dated episodes. No independently timestamped original reporting included."
+      "error": "Situations and episodes checked, including chapters 1704 and 1705. Direct story and chapter pages inaccessible; latest listed show was December 18. No independently timestamped original reporting included."
     }
   ]
 }
