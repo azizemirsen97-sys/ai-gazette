@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2026-12-31",
-  "edition": "evening",
-  "generated_at": "2026-12-31T23:00:12.398134+00:00",
+  "date": "2027-01-01",
+  "edition": "morning",
+  "generated_at": "2027-01-01T16:55:57.635297+00:00",
   "coverage_start": "2026-12-31T00:00:00-05:00",
-  "coverage_end": "2026-12-31T18:00:00-05:00",
-  "next_refresh_at": "2027-01-01T09:00:00-05:00",
+  "coverage_end": "2027-01-01T00:00:00-05:00",
+  "next_refresh_at": "2027-01-01T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,8 +14,34 @@
   },
   "categories": [
     {
+      "name": "AI Research",
+      "stories": [
+        {
+          "id": "mts2138726196657725700",
+          "text": "River AI released River-1-Base, an open-weight model with 2.66 trillion parameters.",
+          "url": "https://www.mts.now/post/2138726196657725700",
+          "source": "MTS",
+          "published_at": "2026-12-31T19:57:15.551+00:00"
+        },
+        {
+          "id": "mts2138851832437055633",
+          "text": "MTS reports that OpenAI published 55 math papers, including a claimed proof of blowup in the unforced 3D Navier–Stokes equations.",
+          "url": "https://www.mts.now/post/2138851832437055633",
+          "source": "MTS",
+          "published_at": "2027-01-01T04:16:29.455+00:00"
+        }
+      ]
+    },
+    {
       "name": "AI & Infrastructure",
       "stories": [
+        {
+          "id": "1b8c5ced9b3e87c516f7",
+          "text": "The FAA could take up to a 10% stake in an AI startup it already pays to help manage air traffic.",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+          "source": "TechCrunch",
+          "published_at": "2027-01-01T00:27:13+00:00"
+        },
         {
           "id": "be499be7730597c0d346",
           "text": "Xcel Energy signed a 20-year power deal for a data center that will require about $8 billion in capital investment. The customer remains unnamed.",
@@ -50,6 +76,13 @@
       "name": "Security",
       "stories": [
         {
+          "id": "2993f49de37ee609dc5b",
+          "text": "Australian retailers Smiggle and Chemist Warehouse reported hacking incidents.",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/smiggle-chemist-warehouse-are-latest-australian-hacking-targets",
+          "source": "Bloomberg Tech",
+          "published_at": "2027-01-01T04:26:49+00:00"
+        },
+        {
           "id": "455aa10eb07661dc20d9",
           "text": "Virginia became the fifth US state this month to declare an emergency after cyberattacks hit its social services and wildlife agencies.",
           "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
@@ -69,6 +102,13 @@
       "name": "Technology & Trade",
       "stories": [
         {
+          "id": "15372f75db46864ebf1d",
+          "text": "Trump raised US tariffs on Canadian autos, putting pressure on cross-border supply chains.",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Business",
+          "published_at": "2027-01-01T04:10:27+00:00"
+        },
+        {
           "id": "d67f178c42aef0d961f6",
           "text": "Trump signed legislation banning Chinese cars from the US market over national security and employment concerns.",
           "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -87,6 +127,13 @@
     {
       "name": "Markets",
       "stories": [
+        {
+          "id": "ffa27dd901843eb3f354",
+          "text": "A Chinese court declared Evergrande’s main mainland property unit bankrupt.",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+          "source": "Bloomberg Markets",
+          "published_at": "2027-01-01T04:35:14+00:00"
+        },
         {
           "id": "a2b5888cb376879d9d8e",
           "text": "The S&P 500 fell 0.9% on the final trading day, ending a fourth straight month of losses but gaining 6.1% for the year.",
@@ -109,99 +156,99 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 5,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "count": 3,
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
-      "count": 12,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "count": 20,
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
       "count": 2,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
-      "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "status": "unavailable",
+      "count": 0,
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 14,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "count": 6,
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 15,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "count": 10,
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
       "count": 8,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "count": 2,
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 6,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "count": 4,
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 7,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "count": 6,
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
-      "count": 1,
-      "checked_at": "2026-12-31T18:00:00-05:00"
+      "count": 0,
+      "checked_at": "2027-01-01T00:00:00-05:00"
     },
     {
       "id": "mts",
       "name": "Monitoring the Situation",
-      "status": "unavailable",
-      "count": 0,
-      "error": "Situations checked. Post pages and chapters 1704 and 1705 inaccessible. Latest show listed December 18."
+      "status": "partial",
+      "count": 2,
+      "error": "Situations checked. Two posts verified via X post IDs. Grok post and chapters 1704 and 1705 inaccessible. Latest show listed December 18."
     },
     {
       "id": "reuters-tech",
