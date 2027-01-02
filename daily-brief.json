@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "edition": "morning",
-  "generated_at": "2027-01-01T16:55:57.635297+00:00",
-  "coverage_start": "2026-12-31T00:00:00-05:00",
-  "coverage_end": "2027-01-01T00:00:00-05:00",
-  "next_refresh_at": "2027-01-01T18:00:00-05:00",
+  "generated_at": "2027-01-02T14:04:08.898228+00:00",
+  "coverage_start": "2027-01-01T00:00:00-05:00",
+  "coverage_end": "2027-01-02T00:00:00-05:00",
+  "next_refresh_at": "2027-01-02T18:00:00-05:00",
   "editorial_mode": "assistant_curated",
   "schedule": {
     "timezone": "America/New_York",
@@ -14,139 +14,94 @@
   },
   "categories": [
     {
-      "name": "AI Research",
+      "name": "AI & Policy",
       "stories": [
         {
-          "id": "mts2138726196657725700",
-          "text": "River AI released River-1-Base, an open-weight model with 2.66 trillion parameters.",
-          "url": "https://www.mts.now/post/2138726196657725700",
+          "id": "mts2139196610173415743",
+          "text": "MTS reports that Grok 5 led SemiAnalysis’s recursive self-improvement benchmark with a score of 39%.",
+          "url": "https://www.mts.now/post/2139196610173415743",
           "source": "MTS",
-          "published_at": "2026-12-31T19:57:15.551+00:00"
+          "published_at": "2027-01-02T03:06:30.873+00:00"
         },
         {
-          "id": "mts2138851832437055633",
-          "text": "MTS reports that OpenAI published 55 math papers, including a claimed proof of blowup in the unforced 3D Navier–Stokes equations.",
-          "url": "https://www.mts.now/post/2138851832437055633",
-          "source": "MTS",
-          "published_at": "2027-01-01T04:16:29.455+00:00"
-        }
-      ]
-    },
-    {
-      "name": "AI & Infrastructure",
-      "stories": [
-        {
-          "id": "1b8c5ced9b3e87c516f7",
-          "text": "The FAA could take up to a 10% stake in an AI startup it already pays to help manage air traffic.",
-          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
-          "source": "TechCrunch",
-          "published_at": "2027-01-01T00:27:13+00:00"
-        },
-        {
-          "id": "be499be7730597c0d346",
-          "text": "Xcel Energy signed a 20-year power deal for a data center that will require about $8 billion in capital investment. The customer remains unnamed.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/xcel-strikes-20-year-deal-to-power-data-center-for-hyperscaler",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-31T13:49:48+00:00"
-        },
-        {
-          "id": "c2af76a298be7ff43e75",
-          "text": "Groq asked a court to dismiss a lawsuit over its $20 billion Nvidia licensing deal, arguing that traditional merger rules do not apply.",
-          "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+          "id": "e75144d5da932a72e49b",
+          "text": "New laws in New York and Illinois require major AI developers to report safety incidents promptly.",
+          "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
           "source": "FT Technology",
-          "published_at": "2026-12-31T17:32:38+00:00"
+          "published_at": "2027-01-01T11:17:08+00:00"
         },
         {
-          "id": "3960c76f48efe8c4fad1",
-          "text": "Data center developers are offering households cash and hiring residents to advocate for projects in their communities.",
-          "url": "https://www.ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
+          "id": "5782a68887c0577a9444",
+          "text": "China published its first comprehensive draft AI law, calling on developers to control extreme risks.",
+          "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
           "source": "FT Technology",
-          "published_at": "2026-12-31T05:00:19+00:00"
+          "published_at": "2027-01-01T09:18:00+00:00"
         },
         {
-          "id": "6ef3c02f3386b01bab79",
-          "text": "Meta is putting Muse, its consumer AI agent, at the center of its strategy for how people interact online.",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-31T12:02:01+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Security",
-      "stories": [
-        {
-          "id": "2993f49de37ee609dc5b",
-          "text": "Australian retailers Smiggle and Chemist Warehouse reported hacking incidents.",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/smiggle-chemist-warehouse-are-latest-australian-hacking-targets",
-          "source": "Bloomberg Tech",
-          "published_at": "2027-01-01T04:26:49+00:00"
-        },
-        {
-          "id": "455aa10eb07661dc20d9",
-          "text": "Virginia became the fifth US state this month to declare an emergency after cyberattacks hit its social services and wildlife agencies.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/virginia-is-fifth-state-to-declare-emergency-after-cyberattacks",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-31T21:43:25+00:00"
-        },
-        {
-          "id": "bf2188cb28dc2ee504ed",
-          "text": "Singapore’s health minister said attackers used AI to accelerate attacks on the healthcare sector and warned that personal data could leak.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-healthcare-a-key-area-of-cyber-attacks-minister-says",
-          "source": "Bloomberg Tech",
-          "published_at": "2026-12-31T05:45:39+00:00"
-        }
-      ]
-    },
-    {
-      "name": "Technology & Trade",
-      "stories": [
-        {
-          "id": "15372f75db46864ebf1d",
-          "text": "Trump raised US tariffs on Canadian autos, putting pressure on cross-border supply chains.",
-          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Business",
-          "published_at": "2027-01-01T04:10:27+00:00"
-        },
-        {
-          "id": "d67f178c42aef0d961f6",
-          "text": "Trump signed legislation banning Chinese cars from the US market over national security and employment concerns.",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Technology",
-          "published_at": "2026-12-31T07:20:23+00:00"
-        },
-        {
-          "id": "2410c2760f55e157d78e",
-          "text": "Chinese smartphone brands are losing ground in Europe as rising memory prices squeeze makers of low-cost phones.",
-          "url": "https://www.ft.com/content/13b6b0ec-b710-4040-9116-434d3a7fc440",
+          "id": "c907b91e64cfa9121c17",
+          "text": "Incoming US House Speaker Hakeem Jeffries called for a pause in developing advanced AI models.",
+          "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
           "source": "FT Technology",
-          "published_at": "2026-12-31T05:00:17+00:00"
+          "published_at": "2027-01-01T15:45:08+00:00"
         }
       ]
     },
     {
-      "name": "Markets",
+      "name": "Privacy & Devices",
       "stories": [
         {
-          "id": "ffa27dd901843eb3f354",
-          "text": "A Chinese court declared Evergrande’s main mainland property unit bankrupt.",
-          "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
-          "source": "Bloomberg Markets",
-          "published_at": "2027-01-01T04:35:14+00:00"
+          "id": "84992e71ae9fb1443ab5",
+          "text": "Anthropic says it mistakenly sent Claude chat titles and location data to fraud prevention vendor Sift for more than two years.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "source": "The Verge",
+          "published_at": "2027-01-01T16:56:47+00:00"
         },
         {
-          "id": "a2b5888cb376879d9d8e",
-          "text": "The S&P 500 fell 0.9% on the final trading day, ending a fourth straight month of losses but gaining 6.1% for the year.",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
-          "source": "Bloomberg Markets",
-          "published_at": "2026-12-31T21:42:53+00:00"
+          "id": "866a936d2cbc04786895",
+          "text": "Plaud warned that a hacker may have accessed private audio recordings, transcripts and AI summaries.",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "source": "The Verge",
+          "published_at": "2027-01-01T21:08:31+00:00"
         },
         {
-          "id": "318085abf6f8071a63d2",
-          "text": "The dollar reached its highest level since March 2025 as rising oil prices fueled inflation concerns.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
+          "id": "36acc1d6577328877e28",
+          "text": "Google raised Pixel 11 prices by as much as $350, with the biggest increases on Pro models.",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "source": "The Verge",
+          "published_at": "2027-01-01T18:03:32+00:00"
+        }
+      ]
+    },
+    {
+      "name": "Transport & Markets",
+      "stories": [
+        {
+          "id": "26b293f442570873c0eb",
+          "text": "The US and Israel launched fresh airstrikes across Iran, reigniting the conflict.",
+          "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
           "source": "Bloomberg Markets",
-          "published_at": "2026-12-31T18:54:30+00:00"
+          "published_at": "2027-01-02T02:18:57+00:00"
+        },
+        {
+          "id": "d92a0b880583c1b11359",
+          "text": "Air India and IndiGo reported international flight disruptions as fighting resumed in the Middle East.",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-02/indian-airlines-face-disruptions-as-iran-conflict-flares-up",
+          "source": "Bloomberg Markets",
+          "published_at": "2027-01-02T03:45:19+00:00"
+        },
+        {
+          "id": "f841905fa920644a04e2",
+          "text": "Transport for London guidance is expected to clear the way for commercial robotaxi services early in 2027.",
+          "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+          "source": "FT Technology",
+          "published_at": "2027-01-01T05:00:19+00:00"
+        },
+        {
+          "id": "6f0a9e538eac695ef813",
+          "text": "D.E. Shaw’s multistrategy hedge funds gained as much as 35.5% in 2026.",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+          "source": "Bloomberg Markets",
+          "published_at": "2027-01-01T15:16:47+00:00"
         }
       ]
     }
@@ -156,106 +111,106 @@
       "id": "nyt-tech",
       "name": "NYT Technology",
       "status": "ok",
-      "count": 3,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "count": 4,
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "ft-tech",
       "name": "FT Technology",
       "status": "ok",
       "count": 20,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "wired-ai",
       "name": "WIRED AI",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "count": 0,
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "mit-tech-review",
       "name": "MIT Technology Review",
       "status": "unavailable",
       "count": 0,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "bloomberg-tech",
       "name": "Bloomberg Tech",
       "status": "ok",
-      "count": 6,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "count": 2,
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "bloomberg-markets",
       "name": "Bloomberg Markets",
       "status": "ok",
-      "count": 10,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "count": 5,
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "bbc-business",
       "name": "BBC Business",
       "status": "ok",
-      "count": 8,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "count": 9,
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "bbc-tech",
       "name": "BBC Technology",
       "status": "ok",
-      "count": 2,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "count": 0,
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "verge",
       "name": "The Verge",
       "status": "ok",
-      "count": 4,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "count": 6,
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "techcrunch",
       "name": "TechCrunch",
       "status": "ok",
-      "count": 6,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "count": 3,
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "openai",
       "name": "OpenAI",
       "status": "ok",
       "count": 0,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
       "count": 0,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "status": "ok",
       "count": 0,
-      "checked_at": "2027-01-01T00:00:00-05:00"
+      "checked_at": "2027-01-02T00:00:00-05:00"
     },
     {
       "id": "mts",
       "name": "Monitoring the Situation",
       "status": "partial",
-      "count": 2,
-      "error": "Situations checked. Two posts verified via X post IDs. Grok post and chapters 1704 and 1705 inaccessible. Latest show listed December 18."
+      "count": 1,
+      "error": "Grok score from Situations headline, time decoded from post ID. Direct post and chapters 1704/1705 unavailable. Latest listed episode Dec 18."
     },
     {
       "id": "reuters-tech",
       "name": "Reuters Technology",
       "status": "unavailable",
       "count": 0,
-      "error": "No verifiable December 31 articles returned by search."
+      "error": "No verified January 1 results."
     }
   ]
 }
